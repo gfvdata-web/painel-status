@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-11-28T20:16:21.476162+00:00",
+    "gerado_em": "2026-11-28T20:17:25.868786+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -16,10 +16,10 @@
       "form_url": "https://forms.gle/7yZAx1WThPf51bv67",
       "form_rotulo": "Enviar palpites (Google Forms)",
       "ultimo_commit_dados": {
-        "data": "2026-11-21T11:52:51Z",
-        "mensagem": "Etapa 5: pontua rodada 21 (resultado saiu depois do envio)",
-        "sha": "27d4851",
-        "url": "https://github.com/gfvdata-web/page-bolao-formula1/commit/27d485159e70ca422319f83db2600331dda5e7b4"
+        "data": "2026-11-28T20:16:21Z",
+        "mensagem": "Etapa 5: atualiza dados via Actions (rodada 22)",
+        "sha": "cb1d543",
+        "url": "https://github.com/gfvdata-web/page-bolao-formula1/commit/cb1d543a14b8f9d87b424b689c9a7fc3b0975e91"
       },
       "ultima_execucao_pipeline": {
         "id": 46185502114,
@@ -30,7 +30,7 @@
         "atualizado_em": "2026-11-28T20:16:17Z",
         "url": "https://github.com/gfvdata-web/page-bolao-formula1/actions/runs/46185502114"
       },
-      "rodada_mais_recente": 21,
+      "rodada_mais_recente": 22,
       "em_vigilia": true,
       "etapas_pipeline": [
         {
@@ -43,22 +43,22 @@
         {
           "chave": "leitura",
           "titulo": "Palpites lidos e rodada identificada",
-          "estado": "andamento",
-          "detalhe": "Processando o texto enviado…",
-          "quando": null
+          "estado": "ok",
+          "detalhe": "Palpites gravados no repositório.",
+          "quando": "2026-11-28T20:16:21Z"
         },
         {
           "chave": "resultado",
           "titulo": "Resultado oficial do quali (Jolpica)",
-          "estado": "pendente",
-          "detalhe": "",
-          "quando": null
+          "estado": "aguardando",
+          "detalhe": "Em vigília: consultando a Jolpica a cada 5 min (até 5 h) até o resultado sair — 1 consulta sem resultado até agora (horário = a mais recente).",
+          "quando": "2026-11-28T20:16:21Z"
         },
         {
           "chave": "pontuacao",
           "titulo": "Pontuação calculada",
           "estado": "pendente",
-          "detalhe": "",
+          "detalhe": "Assim que o resultado sair.",
           "quando": null
         },
         {
