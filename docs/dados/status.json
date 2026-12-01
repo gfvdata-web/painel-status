@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-01T15:49:02.155764+00:00",
+    "gerado_em": "2026-12-01T15:52:33.499329+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -3995,6 +3995,39 @@
           }
         ]
       }
+    },
+    {
+      "slug": "publico_brasileirao",
+      "nome": "Público no Brasileirão",
+      "repo": "PublicoBrasileirao",
+      "pages_url": "https://publico.gfvdata.com/",
+      "destaque": false,
+      "categoria": null,
+      "na_lista": true,
+      "github": true,
+      "ultimo_commit_dados": {
+        "data": "2026-12-01T15:28:33Z",
+        "mensagem": "Primeira versão: público da Série A 2026 por dia e horário",
+        "sha": "d21322e",
+        "url": "https://github.com/gfvdata-web/PublicoBrasileirao/commit/d21322e6d8c49bd7e8e3845974ccd37f09a24b8a"
+      },
+      "site_no_ar": {
+        "ok": true,
+        "status_http": 200
+      },
+      "detalhes": {
+        "coleta": null,
+        "commits_dados": [
+          {
+            "data": "2026-12-01T15:28:33Z",
+            "mensagem": "Primeira versão: público da Série A 2026 por dia e horário",
+            "sha": "d21322e",
+            "url": "https://github.com/gfvdata-web/PublicoBrasileirao/commit/d21322e6d8c49bd7e8e3845974ccd37f09a24b8a"
+          }
+        ],
+        "deploy_pages": null
+      },
+      "alertas": []
     },
     {
       "slug": "esportes",
