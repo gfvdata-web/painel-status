@@ -431,6 +431,28 @@ SITES = [
         "github": True,
     },
     {
+        "slug": "publico_brasileirao",
+        "nome": "Público no Brasileirão",
+        "repo": "PublicoBrasileirao",
+        "pages_url": "https://publico.gfvdata.com/",
+        # O atualizar-dados.yml (terças e sextas) commita docs/data/ quando há borderô novo
+        # da CBF. Sem workflow cadastrado: entre sexta e terça o alerta de 4 dias acenderia,
+        # e depois da última rodada de 2026 o cron é desligado.
+        "caminho_dados": "docs/data",
+        "branch_dados": None,
+        "workflow_arquivo": None,
+        "json_meta_url": None,
+        "form_url": None,
+        "form_rotulo": None,
+        "destaque": False,
+        "pipeline_bolao": False,
+        "pipeline_forms": None,
+        "categoria": None,
+        "na_lista": True,
+        "contagem_url": None,
+        "github": True,
+    },
+    {
         "slug": "esportes",
         "nome": "Esportes para assistir",
         "repo": "SportToWatch",
