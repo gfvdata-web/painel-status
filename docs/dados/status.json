@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-02T15:01:01.411838+00:00",
+    "gerado_em": "2026-12-02T18:01:21.052312+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1186,19 +1186,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-01T09:50:36Z",
-        "mensagem": "Dados de mercado em 2026-12-01",
-        "sha": "b7f2eb5",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/b7f2eb57dcc4ea03426743cd77d011fb5da72d85"
+        "data": "2026-12-02T16:43:01Z",
+        "mensagem": "Dados de mercado em 2026-12-02",
+        "sha": "c839aa1",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c839aa1e621392b508e809b13b5c35a7880a2058"
       },
       "ultima_execucao_pipeline": {
-        "id": 46618496471,
+        "id": 46925922680,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-01T09:38:24Z",
-        "atualizado_em": "2026-12-01T09:50:40Z",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46618496471"
+        "criado_em": "2026-12-02T16:29:03Z",
+        "atualizado_em": "2026-12-02T16:43:07Z",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46925922680"
       },
       "site_no_ar": {
         "ok": true,
@@ -1215,6 +1215,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 46925922680,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-02T16:29:03Z",
+              "atualizado_em": "2026-12-02T16:43:07Z",
+              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46925922680",
+              "duracao_s": 844
+            },
             {
               "id": 46618496471,
               "evento": "schedule",
@@ -1354,26 +1364,16 @@
               "atualizado_em": "2026-11-12T02:13:28Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/43138636707",
               "duracao_s": 638
-            },
-            {
-              "id": 42935196344,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-11T00:56:07Z",
-              "atualizado_em": "2026-11-11T01:07:57Z",
-              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/42935196344",
-              "duracao_s": 710
             }
           ],
           "ultimo_sucesso": {
-            "id": 46618496471,
+            "id": 46925922680,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-01T09:38:24Z",
-            "atualizado_em": "2026-12-01T09:50:40Z",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46618496471"
+            "criado_em": "2026-12-02T16:29:03Z",
+            "atualizado_em": "2026-12-02T16:43:07Z",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46925922680"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1417,6 +1417,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-02T16:43:01Z",
+            "mensagem": "Dados de mercado em 2026-12-02",
+            "sha": "c839aa1",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c839aa1e621392b508e809b13b5c35a7880a2058"
+          },
+          {
             "data": "2026-12-01T09:50:36Z",
             "mensagem": "Dados de mercado em 2026-12-01",
             "sha": "b7f2eb5",
@@ -1439,12 +1445,6 @@
             "mensagem": "Dados de mercado em 2026-11-26",
             "sha": "0180c38",
             "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/0180c3844d996573726120166cfa0d558f7c4457"
-          },
-          {
-            "data": "2026-11-25T04:04:50Z",
-            "mensagem": "Dados de mercado em 2026-11-25",
-            "sha": "89200c2",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/89200c2662daeeb3f2ae7aa5b3a47e52135f9e4e"
           }
         ],
         "deploy_pages": null
@@ -1869,136 +1869,7 @@
         }
       },
       "alertas": [],
-      "historico_arquivo": "dados/historico/chess_tracking.json",
-      "acesso": {
-        "visitantes_unicos": 15,
-        "serie_diaria": [
-          {
-            "data": "2026-11-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-07",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-13",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-14",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-15",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-18",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-19",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-20",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          }
-        ]
-      }
+      "historico_arquivo": "dados/historico/chess_tracking.json"
     },
     {
       "slug": "plants_care",
