@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-03T09:01:06.244005+00:00",
+    "gerado_em": "2026-12-03T12:00:58.481540+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1591,19 +1591,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-02T06:55:42Z",
-        "mensagem": "Atualiza partidas em 2026-12-02T06:55Z",
-        "sha": "555d095",
-        "url": "https://github.com/gfvdata-web/chess-tracking/commit/555d095a84340e255c84447179e365d57de2d41d"
+        "data": "2026-12-03T11:35:15Z",
+        "mensagem": "Atualiza partidas em 2026-12-03T11:35Z",
+        "sha": "a02b8a7",
+        "url": "https://github.com/gfvdata-web/chess-tracking/commit/a02b8a76e000fb547541a42e1829449d27ca7d5b"
       },
       "ultima_execucao_pipeline": {
-        "id": 46828187453,
+        "id": 47097113389,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-02T06:53:24Z",
-        "atualizado_em": "2026-12-02T06:55:46Z",
-        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/46828187453"
+        "criado_em": "2026-12-03T11:33:42Z",
+        "atualizado_em": "2026-12-03T11:35:21Z",
+        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097113389"
       },
       "site_no_ar": {
         "ok": true,
@@ -1620,6 +1620,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 47097113389,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-03T11:33:42Z",
+              "atualizado_em": "2026-12-03T11:35:21Z",
+              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097113389",
+              "duracao_s": 99
+            },
             {
               "id": 46828187453,
               "evento": "schedule",
@@ -1759,26 +1769,16 @@
               "atualizado_em": "2026-11-18T18:03:17Z",
               "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/44365227492",
               "duracao_s": 70
-            },
-            {
-              "id": 44149114226,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-17T18:33:23Z",
-              "atualizado_em": "2026-11-17T18:34:56Z",
-              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/44149114226",
-              "duracao_s": 93
             }
           ],
           "ultimo_sucesso": {
-            "id": 46828187453,
+            "id": 47097113389,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-02T06:53:24Z",
-            "atualizado_em": "2026-12-02T06:55:46Z",
-            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/46828187453"
+            "criado_em": "2026-12-03T11:33:42Z",
+            "atualizado_em": "2026-12-03T11:35:21Z",
+            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097113389"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1830,6 +1830,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-03T11:35:15Z",
+            "mensagem": "Atualiza partidas em 2026-12-03T11:35Z",
+            "sha": "a02b8a7",
+            "url": "https://github.com/gfvdata-web/chess-tracking/commit/a02b8a76e000fb547541a42e1829449d27ca7d5b"
+          },
+          {
             "data": "2026-12-02T06:55:42Z",
             "mensagem": "Atualiza partidas em 2026-12-02T06:55Z",
             "sha": "555d095",
@@ -1852,20 +1858,14 @@
             "mensagem": "Atualiza partidas em 2026-11-28T17:32Z",
             "sha": "58f4b12",
             "url": "https://github.com/gfvdata-web/chess-tracking/commit/58f4b12e8e9e9cad7b9a03c05b51d856ca34685c"
-          },
-          {
-            "data": "2026-11-27T18:58:27Z",
-            "mensagem": "Atualiza partidas em 2026-11-27T18:58Z",
-            "sha": "fa78472",
-            "url": "https://github.com/gfvdata-web/chess-tracking/commit/fa784727139685d47038847ecfcb4fd397a713ab"
           }
         ],
         "deploy_pages": {
           "status": "completed",
           "conclusao": "success",
-          "criado_em": "2026-12-02T06:55:45Z",
-          "atualizado_em": "2026-12-02T06:56:31Z",
-          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/46828502660"
+          "criado_em": "2026-12-03T11:35:19Z",
+          "atualizado_em": "2026-12-03T11:36:03Z",
+          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097370930"
         }
       },
       "alertas": [],
