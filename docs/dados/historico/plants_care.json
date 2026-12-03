@@ -3,8 +3,17 @@
  "nome": "Plants Care",
  "workflow": "sensor-sync.yml",
  "url_workflow": "https://github.com/gfvdata-web/PlantsCare/actions/workflows/sensor-sync.yml",
- "atualizado_em": "2026-12-02T15:01:34.889729+00:00",
+ "atualizado_em": "2026-12-03T18:01:30.147377+00:00",
  "execucoes": [
+  {
+   "id": 47138542583,
+   "criado_em": "2026-12-03T15:26:20Z",
+   "evento": "schedule",
+   "conclusao": "success",
+   "duracao_s": 57,
+   "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47138542583",
+   "avisos": null
+  },
   {
    "id": 46877617332,
    "criado_em": "2026-12-02T12:05:26Z",
