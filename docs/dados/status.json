@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-03T18:01:01.748554+00:00",
+    "gerado_em": "2026-12-03T21:00:59.975954+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1186,19 +1186,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-02T16:43:01Z",
-        "mensagem": "Dados de mercado em 2026-12-02",
-        "sha": "c839aa1",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c839aa1e621392b508e809b13b5c35a7880a2058"
+        "data": "2026-12-03T20:58:59Z",
+        "mensagem": "Dados de mercado em 2026-12-03",
+        "sha": "58ff202",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/58ff2027edfe3b5a3237695ade552817f1de9e9a"
       },
       "ultima_execucao_pipeline": {
-        "id": 46925922680,
+        "id": 47199487340,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-02T16:29:03Z",
-        "atualizado_em": "2026-12-02T16:43:07Z",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46925922680"
+        "criado_em": "2026-12-03T20:46:17Z",
+        "atualizado_em": "2026-12-03T20:59:05Z",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/47199487340"
       },
       "site_no_ar": {
         "ok": true,
@@ -1215,6 +1215,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 47199487340,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-03T20:46:17Z",
+              "atualizado_em": "2026-12-03T20:59:05Z",
+              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/47199487340",
+              "duracao_s": 768
+            },
             {
               "id": 46925922680,
               "evento": "schedule",
@@ -1354,26 +1364,16 @@
               "atualizado_em": "2026-11-13T01:45:57Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/43345798900",
               "duracao_s": 752
-            },
-            {
-              "id": 43138636707,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-12T02:02:50Z",
-              "atualizado_em": "2026-11-12T02:13:28Z",
-              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/43138636707",
-              "duracao_s": 638
             }
           ],
           "ultimo_sucesso": {
-            "id": 46925922680,
+            "id": 47199487340,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-02T16:29:03Z",
-            "atualizado_em": "2026-12-02T16:43:07Z",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/46925922680"
+            "criado_em": "2026-12-03T20:46:17Z",
+            "atualizado_em": "2026-12-03T20:59:05Z",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/47199487340"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1417,6 +1417,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-03T20:58:59Z",
+            "mensagem": "Dados de mercado em 2026-12-03",
+            "sha": "58ff202",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/58ff2027edfe3b5a3237695ade552817f1de9e9a"
+          },
+          {
             "data": "2026-12-02T16:43:01Z",
             "mensagem": "Dados de mercado em 2026-12-02",
             "sha": "c839aa1",
@@ -1439,12 +1445,6 @@
             "mensagem": "Dados de mercado em 2026-11-27",
             "sha": "b63d9f0",
             "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/b63d9f0631709059d10f6a7ecc635c1f9697fce8"
-          },
-          {
-            "data": "2026-11-26T03:26:36Z",
-            "mensagem": "Dados de mercado em 2026-11-26",
-            "sha": "0180c38",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/0180c3844d996573726120166cfa0d558f7c4457"
           }
         ],
         "deploy_pages": null
@@ -4060,7 +4060,136 @@
         ],
         "deploy_pages": null
       },
-      "alertas": []
+      "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 6,
+        "serie_diaria": [
+          {
+            "data": "2026-11-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-16",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-20",
+            "visitantes": 3
+          },
+          {
+            "data": "2026-11-21",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 2
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "notas_fiscais",
