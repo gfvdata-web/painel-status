@@ -3,8 +3,22 @@
  "nome": "Plants Care",
  "workflow": "sensor-sync.yml",
  "url_workflow": "https://github.com/gfvdata-web/PlantsCare/actions/workflows/sensor-sync.yml",
- "atualizado_em": "2026-12-04T09:01:18.538107+00:00",
+ "atualizado_em": "2026-12-04T21:01:27.066254+00:00",
  "execucoes": [
+  {
+   "id": 47399146998,
+   "criado_em": "2026-12-04T18:34:19Z",
+   "evento": "schedule",
+   "conclusao": "failure",
+   "duracao_s": 76,
+   "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47399146998",
+   "avisos": null,
+   "motivo": {
+    "job": "sincronizar",
+    "passo": "Baixar planilha → data/esp32/",
+    "mensagem": "TimeoutError: The read operation timed out"
+   }
+  },
   {
    "id": 47300687343,
    "criado_em": "2026-12-04T08:48:01Z",
