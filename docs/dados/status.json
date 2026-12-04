@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-04T15:01:12.625940+00:00",
+    "gerado_em": "2026-12-04T18:01:06.191072+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1450,7 +1450,136 @@
         "deploy_pages": null
       },
       "alertas": [],
-      "historico_arquivo": "dados/historico/simulador_investimentos.json"
+      "historico_arquivo": "dados/historico/simulador_investimentos.json",
+      "acesso": {
+        "visitantes_unicos": 3,
+        "serie_diaria": [
+          {
+            "data": "2026-11-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-16",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-21",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "chess_tracking",
@@ -1462,19 +1591,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-03T11:35:15Z",
-        "mensagem": "Atualiza partidas em 2026-12-03T11:35Z",
-        "sha": "a02b8a7",
-        "url": "https://github.com/gfvdata-web/chess-tracking/commit/a02b8a76e000fb547541a42e1829449d27ca7d5b"
+        "data": "2026-12-04T17:57:20Z",
+        "mensagem": "Atualiza partidas em 2026-12-04T17:57Z",
+        "sha": "21a8fcb",
+        "url": "https://github.com/gfvdata-web/chess-tracking/commit/21a8fcb13f30ed4e6d122629326b9a9113dae254"
       },
       "ultima_execucao_pipeline": {
-        "id": 47097113389,
+        "id": 47392344051,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-03T11:33:42Z",
-        "atualizado_em": "2026-12-03T11:35:21Z",
-        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097113389"
+        "criado_em": "2026-12-04T17:56:16Z",
+        "atualizado_em": "2026-12-04T17:57:25Z",
+        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47392344051"
       },
       "site_no_ar": {
         "ok": true,
@@ -1491,6 +1620,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 47392344051,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-04T17:56:16Z",
+              "atualizado_em": "2026-12-04T17:57:25Z",
+              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47392344051",
+              "duracao_s": 69
+            },
             {
               "id": 47097113389,
               "evento": "schedule",
@@ -1630,26 +1769,16 @@
               "atualizado_em": "2026-11-19T18:17:05Z",
               "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/44585948224",
               "duracao_s": 71
-            },
-            {
-              "id": 44365227492,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-18T18:02:07Z",
-              "atualizado_em": "2026-11-18T18:03:17Z",
-              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/44365227492",
-              "duracao_s": 70
             }
           ],
           "ultimo_sucesso": {
-            "id": 47097113389,
+            "id": 47392344051,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-03T11:33:42Z",
-            "atualizado_em": "2026-12-03T11:35:21Z",
-            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097113389"
+            "criado_em": "2026-12-04T17:56:16Z",
+            "atualizado_em": "2026-12-04T17:57:25Z",
+            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47392344051"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1701,6 +1830,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-04T17:57:20Z",
+            "mensagem": "Atualiza partidas em 2026-12-04T17:57Z",
+            "sha": "21a8fcb",
+            "url": "https://github.com/gfvdata-web/chess-tracking/commit/21a8fcb13f30ed4e6d122629326b9a9113dae254"
+          },
+          {
             "data": "2026-12-03T11:35:15Z",
             "mensagem": "Atualiza partidas em 2026-12-03T11:35Z",
             "sha": "a02b8a7",
@@ -1723,20 +1858,14 @@
             "mensagem": "Atualiza partidas em 2026-11-29T17:50Z",
             "sha": "c3af5df",
             "url": "https://github.com/gfvdata-web/chess-tracking/commit/c3af5df549faec0b050c65d394ef69debc12d929"
-          },
-          {
-            "data": "2026-11-28T17:32:03Z",
-            "mensagem": "Atualiza partidas em 2026-11-28T17:32Z",
-            "sha": "58f4b12",
-            "url": "https://github.com/gfvdata-web/chess-tracking/commit/58f4b12e8e9e9cad7b9a03c05b51d856ca34685c"
           }
         ],
         "deploy_pages": {
           "status": "completed",
           "conclusao": "success",
-          "criado_em": "2026-12-03T11:35:19Z",
-          "atualizado_em": "2026-12-03T11:36:03Z",
-          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47097370930"
+          "criado_em": "2026-12-04T17:57:23Z",
+          "atualizado_em": "2026-12-04T17:58:05Z",
+          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47392534714"
         }
       },
       "alertas": [],
@@ -2944,136 +3073,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 15,
-        "serie_diaria": [
-          {
-            "data": "2026-11-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-13",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-14",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-15",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-18",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-19",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-20",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "genai",
@@ -3187,136 +3187,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 11,
-        "serie_diaria": [
-          {
-            "data": "2026-11-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-13",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-14",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-15",
-            "visitantes": 2
-          },
-          {
-            "data": "2026-11-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-18",
-            "visitantes": 3
-          },
-          {
-            "data": "2026-11-19",
-            "visitantes": 2
-          },
-          {
-            "data": "2026-11-20",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "radar_precos",
