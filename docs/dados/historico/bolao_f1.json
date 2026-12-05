@@ -3,8 +3,17 @@
  "nome": "Bolão F1",
  "workflow": "pipeline.yml",
  "url_workflow": "https://github.com/gfvdata-web/page-bolao-formula1/actions/workflows/pipeline.yml",
- "atualizado_em": "2026-11-28T23:49:00.133570+00:00",
+ "atualizado_em": "2026-12-05T19:05:12.299718+00:00",
  "execucoes": [
+  {
+   "id": 47532975238,
+   "criado_em": "2026-12-05T14:52:37Z",
+   "evento": "repository_dispatch",
+   "conclusao": "success",
+   "duracao_s": 15039,
+   "url": "https://github.com/gfvdata-web/page-bolao-formula1/actions/runs/47532975238",
+   "avisos": []
+  },
   {
    "id": 46185502114,
    "criado_em": "2026-11-28T20:16:13Z",

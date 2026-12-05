@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-05T18:55:06.030983+00:00",
+    "gerado_em": "2026-12-05T19:05:12.300159+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -16,22 +16,22 @@
       "form_url": "https://forms.gle/7yZAx1WThPf51bv67",
       "form_rotulo": "Enviar palpites (Google Forms)",
       "ultimo_commit_dados": {
-        "data": "2026-12-05T14:52:45Z",
-        "mensagem": "Etapa 5: atualiza dados via Actions (rodada 23)",
-        "sha": "6dc375f",
-        "url": "https://github.com/gfvdata-web/page-bolao-formula1/commit/6dc375fba1d0110840497a9ab1103d3753c972e7"
+        "data": "2026-12-05T19:03:10Z",
+        "mensagem": "Etapa 5: pontua rodada 23 (resultado saiu depois do envio)",
+        "sha": "4c7a2d9",
+        "url": "https://github.com/gfvdata-web/page-bolao-formula1/commit/4c7a2d9f504d5b0a36808b2fe85d32bb4123c284"
       },
       "ultima_execucao_pipeline": {
         "id": 47532975238,
         "evento": "repository_dispatch",
-        "status": "in_progress",
-        "conclusao": null,
+        "status": "completed",
+        "conclusao": "success",
         "criado_em": "2026-12-05T14:52:37Z",
-        "atualizado_em": "2026-12-05T14:52:41Z",
+        "atualizado_em": "2026-12-05T19:03:16Z",
         "url": "https://github.com/gfvdata-web/page-bolao-formula1/actions/runs/47532975238"
       },
       "rodada_mais_recente": 23,
-      "em_vigilia": true,
+      "em_vigilia": false,
       "etapas_pipeline": [
         {
           "chave": "forms",
@@ -50,23 +50,23 @@
         {
           "chave": "resultado",
           "titulo": "Resultado oficial do quali (Jolpica)",
-          "estado": "aguardando",
-          "detalhe": "Em vigília: consultando a Jolpica a cada 5 min (até 5 h) até o resultado sair — 49 consultas sem resultado até agora (horário = a mais recente).",
-          "quando": "2026-12-05T18:52:46Z"
+          "estado": "ok",
+          "detalhe": "Saiu depois do envio — obtido pela vigília.",
+          "quando": "2026-12-05T19:03:12Z"
         },
         {
           "chave": "pontuacao",
           "titulo": "Pontuação calculada",
-          "estado": "pendente",
-          "detalhe": "Assim que o resultado sair.",
-          "quando": null
+          "estado": "ok",
+          "detalhe": "",
+          "quando": "2026-12-05T19:03:12Z"
         },
         {
           "chave": "pagina",
           "titulo": "Página atualizada (GitHub Pages)",
-          "estado": "pendente",
-          "detalhe": "",
-          "quando": null
+          "estado": "ok",
+          "detalhe": "Placar novo no ar.",
+          "quando": "2026-12-05T19:03:56Z"
         }
       ],
       "site_no_ar": {
