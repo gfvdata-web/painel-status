@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-05T18:24:49.820555+00:00",
+    "gerado_em": "2026-12-05T18:34:55.352041+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -51,8 +51,8 @@
           "chave": "resultado",
           "titulo": "Resultado oficial do quali (Jolpica)",
           "estado": "aguardando",
-          "detalhe": "Em vigília: consultando a Jolpica a cada 5 min (até 5 h) até o resultado sair — 43 consultas sem resultado até agora (horário = a mais recente).",
-          "quando": "2026-12-05T18:22:46Z"
+          "detalhe": "Em vigília: consultando a Jolpica a cada 5 min (até 5 h) até o resultado sair — 45 consultas sem resultado até agora (horário = a mais recente).",
+          "quando": "2026-12-05T18:32:46Z"
         },
         {
           "chave": "pontuacao",
