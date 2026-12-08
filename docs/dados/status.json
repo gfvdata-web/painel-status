@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-08T06:58:01.384241+00:00",
+    "gerado_em": "2026-12-08T09:00:47.597418+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1192,18 +1192,18 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-05T02:52:05Z",
-        "mensagem": "Dados de mercado em 2026-12-05",
-        "sha": "ac66a9a",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/ac66a9a392044c0c6e8d3cde0ab1067061dea198"
+        "data": "2026-12-08T07:06:26Z",
+        "mensagem": "Dados de mercado em 2026-12-08",
+        "sha": "9316c38",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/9316c38eb49652615397dfe88cca88492d84309a"
       },
       "ultima_execucao_pipeline": {
         "id": 48006242532,
         "evento": "schedule",
-        "status": "in_progress",
-        "conclusao": null,
+        "status": "completed",
+        "conclusao": "success",
         "criado_em": "2026-12-08T06:55:26Z",
-        "atualizado_em": "2026-12-08T06:55:29Z",
+        "atualizado_em": "2026-12-08T07:06:30Z",
         "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48006242532"
       },
       "site_no_ar": {
@@ -1224,12 +1224,12 @@
             {
               "id": 48006242532,
               "evento": "schedule",
-              "status": "in_progress",
-              "conclusao": null,
+              "status": "completed",
+              "conclusao": "success",
               "criado_em": "2026-12-08T06:55:26Z",
-              "atualizado_em": "2026-12-08T06:55:29Z",
+              "atualizado_em": "2026-12-08T07:06:30Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48006242532",
-              "duracao_s": null
+              "duracao_s": 664
             },
             {
               "id": 47469098892,
@@ -1373,13 +1373,13 @@
             }
           ],
           "ultimo_sucesso": {
-            "id": 47469098892,
+            "id": 48006242532,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-05T02:42:15Z",
-            "atualizado_em": "2026-12-05T02:52:09Z",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/47469098892"
+            "criado_em": "2026-12-08T06:55:26Z",
+            "atualizado_em": "2026-12-08T07:06:30Z",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48006242532"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1397,27 +1397,37 @@
             },
             {
               "nome": "Coletar",
-              "conclusao": "in_progress"
+              "conclusao": "success"
             },
             {
               "nome": "Validar o que foi coletado",
-              "conclusao": "pending"
+              "conclusao": "success"
             },
             {
               "nome": "Commitar se algo mudou",
-              "conclusao": "pending"
+              "conclusao": "success"
             },
             {
               "nome": "Post Run actions/setup-python@v7",
-              "conclusao": "pending"
+              "conclusao": "success"
             },
             {
               "nome": "Post Run actions/checkout@v7",
-              "conclusao": "pending"
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
             }
           ]
         },
         "commits_dados": [
+          {
+            "data": "2026-12-08T07:06:26Z",
+            "mensagem": "Dados de mercado em 2026-12-08",
+            "sha": "9316c38",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/9316c38eb49652615397dfe88cca88492d84309a"
+          },
           {
             "data": "2026-12-05T02:52:05Z",
             "mensagem": "Dados de mercado em 2026-12-05",
@@ -1441,12 +1451,6 @@
             "mensagem": "Dados de mercado em 2026-12-02",
             "sha": "c839aa1",
             "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c839aa1e621392b508e809b13b5c35a7880a2058"
-          },
-          {
-            "data": "2026-12-01T09:50:36Z",
-            "mensagem": "Dados de mercado em 2026-12-01",
-            "sha": "b7f2eb5",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/b7f2eb57dcc4ea03426743cd77d011fb5da72d85"
           }
         ],
         "deploy_pages": null
