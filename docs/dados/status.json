@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-07T21:01:07.628132+00:00",
+    "gerado_em": "2026-12-08T00:01:05.643465+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -77,10 +77,6 @@
       "acesso": {
         "visitantes_unicos": 45,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -273,10 +269,6 @@
       "acesso": {
         "visitantes_unicos": 21,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 1
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -600,10 +592,6 @@
         "visitantes_unicos": 12,
         "serie_diaria": [
           {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
             "data": "2026-11-08",
             "visitantes": 0
           },
@@ -925,10 +913,6 @@
       "acesso": {
         "visitantes_unicos": 7,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -1461,10 +1445,6 @@
         "visitantes_unicos": 3,
         "serie_diaria": [
           {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
             "data": "2026-11-08",
             "visitantes": 0
           },
@@ -1597,19 +1577,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-06T17:52:34Z",
-        "mensagem": "Atualiza partidas em 2026-12-06T17:52Z",
-        "sha": "c51b7ec",
-        "url": "https://github.com/gfvdata-web/chess-tracking/commit/c51b7eca8a245873ac7c047491e7f7e771bf84be"
+        "data": "2026-12-07T22:52:15Z",
+        "mensagem": "Atualiza partidas em 2026-12-07T22:52Z",
+        "sha": "6e615ac",
+        "url": "https://github.com/gfvdata-web/chess-tracking/commit/6e615acf71d9280b35e0aa41218b4061ec800185"
       },
       "ultima_execucao_pipeline": {
-        "id": 47681682592,
+        "id": 47938365775,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-06T17:51:48Z",
-        "atualizado_em": "2026-12-06T17:52:39Z",
-        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47681682592"
+        "criado_em": "2026-12-07T22:50:54Z",
+        "atualizado_em": "2026-12-07T22:52:20Z",
+        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47938365775"
       },
       "site_no_ar": {
         "ok": true,
@@ -1626,6 +1606,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 47938365775,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-07T22:50:54Z",
+              "atualizado_em": "2026-12-07T22:52:20Z",
+              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47938365775",
+              "duracao_s": 86
+            },
             {
               "id": 47681682592,
               "evento": "schedule",
@@ -1765,26 +1755,16 @@
               "atualizado_em": "2026-11-22T17:09:38Z",
               "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/45047754107",
               "duracao_s": 65
-            },
-            {
-              "id": 44926374397,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-21T16:46:14Z",
-              "atualizado_em": "2026-11-21T16:47:34Z",
-              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/44926374397",
-              "duracao_s": 80
             }
           ],
           "ultimo_sucesso": {
-            "id": 47681682592,
+            "id": 47938365775,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-06T17:51:48Z",
-            "atualizado_em": "2026-12-06T17:52:39Z",
-            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47681682592"
+            "criado_em": "2026-12-07T22:50:54Z",
+            "atualizado_em": "2026-12-07T22:52:20Z",
+            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47938365775"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1836,6 +1816,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-07T22:52:15Z",
+            "mensagem": "Atualiza partidas em 2026-12-07T22:52Z",
+            "sha": "6e615ac",
+            "url": "https://github.com/gfvdata-web/chess-tracking/commit/6e615acf71d9280b35e0aa41218b4061ec800185"
+          },
+          {
             "data": "2026-12-06T17:52:34Z",
             "mensagem": "Atualiza partidas em 2026-12-06T17:52Z",
             "sha": "c51b7ec",
@@ -1858,20 +1844,14 @@
             "mensagem": "Atualiza partidas em 2026-12-03T11:35Z",
             "sha": "a02b8a7",
             "url": "https://github.com/gfvdata-web/chess-tracking/commit/a02b8a76e000fb547541a42e1829449d27ca7d5b"
-          },
-          {
-            "data": "2026-12-02T06:55:42Z",
-            "mensagem": "Atualiza partidas em 2026-12-02T06:55Z",
-            "sha": "555d095",
-            "url": "https://github.com/gfvdata-web/chess-tracking/commit/555d095a84340e255c84447179e365d57de2d41d"
           }
         ],
         "deploy_pages": {
           "status": "completed",
           "conclusao": "success",
-          "criado_em": "2026-12-06T17:52:37Z",
-          "atualizado_em": "2026-12-06T17:53:15Z",
-          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47681764657"
+          "criado_em": "2026-12-07T22:52:18Z",
+          "atualizado_em": "2026-12-07T22:52:56Z",
+          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47938608204"
         }
       },
       "alertas": [],
@@ -1879,10 +1859,6 @@
       "acesso": {
         "visitantes_unicos": 15,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 1
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -2018,19 +1994,19 @@
       "form_url": "https://forms.gle/y3uXaukJXmP9GMED7",
       "form_rotulo": "Enviar fotos",
       "ultimo_commit_dados": {
-        "data": "2026-12-07T09:17:03Z",
-        "mensagem": "dados: leituras do esp32-01 até 2026-12-07T09:07",
-        "sha": "ad99c4e",
-        "url": "https://github.com/gfvdata-web/PlantsCare/commit/ad99c4e02070f2c46a83cd2ea93b5f57455f237a"
+        "data": "2026-12-07T23:28:36Z",
+        "mensagem": "dados: leituras do esp32-01 até 2026-12-07T23:22",
+        "sha": "08d8a85",
+        "url": "https://github.com/gfvdata-web/PlantsCare/commit/08d8a85057a4bb74a432e02b7cf2029fd32a62ac"
       },
       "ultima_execucao_pipeline": {
-        "id": 47788319021,
+        "id": 47944677116,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-07T09:16:45Z",
-        "atualizado_em": "2026-12-07T09:17:36Z",
-        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47788319021"
+        "criado_em": "2026-12-07T23:28:19Z",
+        "atualizado_em": "2026-12-07T23:29:10Z",
+        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47944677116"
       },
       "site_no_ar": {
         "ok": true,
@@ -2047,6 +2023,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 47944677116,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-07T23:28:19Z",
+              "atualizado_em": "2026-12-07T23:29:10Z",
+              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47944677116",
+              "duracao_s": 51
+            },
             {
               "id": 47788319021,
               "evento": "schedule",
@@ -2186,26 +2172,16 @@
               "atualizado_em": "2026-11-30T23:02:01Z",
               "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/46532694651",
               "duracao_s": 47
-            },
-            {
-              "id": 46391850898,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-30T09:34:44Z",
-              "atualizado_em": "2026-11-30T09:35:32Z",
-              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/46391850898",
-              "duracao_s": 48
             }
           ],
           "ultimo_sucesso": {
-            "id": 47788319021,
+            "id": 47944677116,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-07T09:16:45Z",
-            "atualizado_em": "2026-12-07T09:17:36Z",
-            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47788319021"
+            "criado_em": "2026-12-07T23:28:19Z",
+            "atualizado_em": "2026-12-07T23:29:10Z",
+            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47944677116"
           },
           "ultima_falha": {
             "id": 47399146998,
@@ -2270,6 +2246,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-07T23:28:36Z",
+            "mensagem": "dados: leituras do esp32-01 até 2026-12-07T23:22",
+            "sha": "08d8a85",
+            "url": "https://github.com/gfvdata-web/PlantsCare/commit/08d8a85057a4bb74a432e02b7cf2029fd32a62ac"
+          },
+          {
             "data": "2026-12-07T09:17:03Z",
             "mensagem": "dados: leituras do esp32-01 até 2026-12-07T09:07",
             "sha": "ad99c4e",
@@ -2292,12 +2274,6 @@
             "mensagem": "dados: leituras do esp32-01 até 2026-12-06T08:22",
             "sha": "3116260",
             "url": "https://github.com/gfvdata-web/PlantsCare/commit/31162602516af56dc9ab1defade2181ace841bfc"
-          },
-          {
-            "data": "2026-12-06T00:42:01Z",
-            "mensagem": "dados: leituras do esp32-01 até 2026-12-06T00:37",
-            "sha": "ac563ff",
-            "url": "https://github.com/gfvdata-web/PlantsCare/commit/ac563ff79babb805221c73a1aff80f920872acf1"
           }
         ],
         "deploy_pages": null
@@ -2349,10 +2325,6 @@
       "acesso": {
         "visitantes_unicos": 12,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -2542,10 +2514,6 @@
         "visitantes_unicos": 6,
         "serie_diaria": [
           {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
             "data": "2026-11-08",
             "visitantes": 0
           },
@@ -2709,10 +2677,6 @@
       "acesso": {
         "visitantes_unicos": 1,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -2911,10 +2875,6 @@
         "visitantes_unicos": 5,
         "serie_diaria": [
           {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
             "data": "2026-11-08",
             "visitantes": 0
           },
@@ -3092,7 +3052,132 @@
         ],
         "deploy_pages": null
       },
-      "alertas": []
+      "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 15,
+        "serie_diaria": [
+          {
+            "data": "2026-11-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-16",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-21",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "genai",
@@ -3210,10 +3295,6 @@
       "acesso": {
         "visitantes_unicos": 11,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -3390,10 +3471,6 @@
       "acesso": {
         "visitantes_unicos": 8,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -3598,10 +3675,6 @@
         "visitantes_unicos": 49,
         "serie_diaria": [
           {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
-          {
             "data": "2026-11-08",
             "visitantes": 0
           },
@@ -3759,10 +3832,6 @@
       "acesso": {
         "visitantes_unicos": 9,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -3952,12 +4021,8 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 7,
+        "visitantes_unicos": 8,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0
@@ -4076,7 +4141,7 @@
           },
           {
             "data": "2026-12-07",
-            "visitantes": 1
+            "visitantes": 2
           }
         ]
       }
@@ -4163,10 +4228,6 @@
       "acesso": {
         "visitantes_unicos": 27,
         "serie_diaria": [
-          {
-            "data": "2026-11-07",
-            "visitantes": 0
-          },
           {
             "data": "2026-11-08",
             "visitantes": 0

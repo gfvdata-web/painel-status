@@ -3,8 +3,17 @@
  "nome": "Chess Tracking",
  "workflow": "atualizar-partidas.yml",
  "url_workflow": "https://github.com/gfvdata-web/chess-tracking/actions/workflows/atualizar-partidas.yml",
- "atualizado_em": "2026-12-06T18:01:15.030831+00:00",
+ "atualizado_em": "2026-12-08T00:01:23.910392+00:00",
  "execucoes": [
+  {
+   "id": 47938365775,
+   "criado_em": "2026-12-07T22:50:54Z",
+   "evento": "schedule",
+   "conclusao": "success",
+   "duracao_s": 86,
+   "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/47938365775",
+   "avisos": []
+  },
   {
    "id": 47681682592,
    "criado_em": "2026-12-06T17:51:48Z",
