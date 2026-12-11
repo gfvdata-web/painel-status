@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-11T00:01:01.588113+00:00",
+    "gerado_em": "2026-12-11T03:01:07.551025+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -196,6 +196,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -267,7 +271,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 26,
+        "visitantes_unicos": 29,
         "serie_diaria": [
           {
             "data": "2026-11-11",
@@ -387,22 +391,22 @@
           },
           {
             "data": "2026-12-10",
-            "visitantes": 5
+            "visitantes": 8
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       },
       "downloads": {
-        "total": 23,
+        "total": 25,
         "skill": 8,
-        "csv": 15,
-        "por_navegador": 22,
+        "csv": 17,
+        "por_navegador": 24,
         "por_script": 1,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-11",
-            "downloads": 0
-          },
           {
             "data": "2026-11-12",
             "downloads": 2
@@ -517,7 +521,11 @@
           },
           {
             "data": "2026-12-10",
-            "downloads": 1
+            "downloads": 3
+          },
+          {
+            "data": "2026-12-11",
+            "downloads": 0
           }
         ]
       }
@@ -710,6 +718,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       },
@@ -721,10 +733,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-11",
-            "downloads": 0
-          },
           {
             "data": "2026-11-12",
             "downloads": 0
@@ -839,6 +847,10 @@
           },
           {
             "data": "2026-12-10",
+            "downloads": 0
+          },
+          {
+            "data": "2026-12-11",
             "downloads": 0
           }
         ]
@@ -1032,6 +1044,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       },
@@ -1043,10 +1059,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-11",
-            "downloads": 0
-          },
           {
             "data": "2026-11-12",
             "downloads": 2
@@ -1161,6 +1173,10 @@
           },
           {
             "data": "2026-12-10",
+            "downloads": 0
+          },
+          {
+            "data": "2026-12-11",
             "downloads": 0
           }
         ]
@@ -1563,6 +1579,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -1577,19 +1597,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-10T00:05:34Z",
-        "mensagem": "Atualiza partidas em 2026-12-10T00:05Z",
-        "sha": "48b5637",
-        "url": "https://github.com/gfvdata-web/chess-tracking/commit/48b563733087a7c5b935ccc3428703172413d116"
+        "data": "2026-12-11T02:37:27Z",
+        "mensagem": "Atualiza partidas em 2026-12-11T02:37Z",
+        "sha": "c353ed6",
+        "url": "https://github.com/gfvdata-web/chess-tracking/commit/c353ed6893f661c69d4d208eb5a4377f23a10691"
       },
       "ultima_execucao_pipeline": {
-        "id": 48436353208,
+        "id": 48699404790,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-10T00:04:22Z",
-        "atualizado_em": "2026-12-10T00:05:39Z",
-        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48436353208"
+        "criado_em": "2026-12-11T02:36:06Z",
+        "atualizado_em": "2026-12-11T02:37:32Z",
+        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48699404790"
       },
       "site_no_ar": {
         "ok": true,
@@ -1606,6 +1626,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 48699404790,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-11T02:36:06Z",
+              "atualizado_em": "2026-12-11T02:37:32Z",
+              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48699404790",
+              "duracao_s": 86
+            },
             {
               "id": 48436353208,
               "evento": "schedule",
@@ -1745,26 +1775,16 @@
               "atualizado_em": "2026-11-25T19:15:54Z",
               "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/45683227243",
               "duracao_s": 80
-            },
-            {
-              "id": 45477655702,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-24T20:08:39Z",
-              "atualizado_em": "2026-11-24T20:10:05Z",
-              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/45477655702",
-              "duracao_s": 86
             }
           ],
           "ultimo_sucesso": {
-            "id": 48436353208,
+            "id": 48699404790,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-10T00:04:22Z",
-            "atualizado_em": "2026-12-10T00:05:39Z",
-            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48436353208"
+            "criado_em": "2026-12-11T02:36:06Z",
+            "atualizado_em": "2026-12-11T02:37:32Z",
+            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48699404790"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1816,6 +1836,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-11T02:37:27Z",
+            "mensagem": "Atualiza partidas em 2026-12-11T02:37Z",
+            "sha": "c353ed6",
+            "url": "https://github.com/gfvdata-web/chess-tracking/commit/c353ed6893f661c69d4d208eb5a4377f23a10691"
+          },
+          {
             "data": "2026-12-10T00:05:34Z",
             "mensagem": "Atualiza partidas em 2026-12-10T00:05Z",
             "sha": "48b5637",
@@ -1838,20 +1864,14 @@
             "mensagem": "Atualiza partidas em 2026-12-06T17:52Z",
             "sha": "c51b7ec",
             "url": "https://github.com/gfvdata-web/chess-tracking/commit/c51b7eca8a245873ac7c047491e7f7e771bf84be"
-          },
-          {
-            "data": "2026-12-05T17:58:49Z",
-            "mensagem": "Atualiza partidas em 2026-12-05T17:58Z",
-            "sha": "03ac41a",
-            "url": "https://github.com/gfvdata-web/chess-tracking/commit/03ac41a6299e688c4c78a1ef7175ac6726d8854a"
           }
         ],
         "deploy_pages": {
           "status": "completed",
           "conclusao": "success",
-          "criado_em": "2026-12-10T00:05:37Z",
-          "atualizado_em": "2026-12-10T00:06:27Z",
-          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48436548569"
+          "criado_em": "2026-12-11T02:37:30Z",
+          "atualizado_em": "2026-12-11T02:38:16Z",
+          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48699583931"
         }
       },
       "alertas": [],
@@ -1977,6 +1997,10 @@
           },
           {
             "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
             "visitantes": 0
           }
         ]
@@ -2444,6 +2468,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -2632,6 +2660,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -2795,6 +2827,10 @@
           },
           {
             "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
             "visitantes": 0
           }
         ]
@@ -2993,6 +3029,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -3052,132 +3092,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 15,
-        "serie_diaria": [
-          {
-            "data": "2026-11-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-13",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-14",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-15",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-18",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-19",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-20",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-07",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-10",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "genai",
@@ -3414,6 +3329,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -3589,6 +3508,10 @@
           },
           {
             "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
             "visitantes": 0
           }
         ]
@@ -3793,6 +3716,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
@@ -3807,10 +3734,10 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-11-15T00:49:22Z",
-        "mensagem": "Dias de clima agradável por município com dados do INMET",
-        "sha": "12920e5",
-        "url": "https://github.com/gfvdata-web/DiasAgradaveisMunicipio/commit/12920e5de1eff4c5257c13cace100625ceae8fa2"
+        "data": "2026-12-11T02:26:40Z",
+        "mensagem": "Dados do INMET atualizados (2026-12-11)",
+        "sha": "ee28adf",
+        "url": "https://github.com/gfvdata-web/DiasAgradaveisMunicipio/commit/ee28adf19557edeac72c4bb69b1084c81eb905cc"
       },
       "site_no_ar": {
         "ok": true,
@@ -3819,6 +3746,12 @@
       "detalhes": {
         "coleta": null,
         "commits_dados": [
+          {
+            "data": "2026-12-11T02:26:40Z",
+            "mensagem": "Dados do INMET atualizados (2026-12-11)",
+            "sha": "ee28adf",
+            "url": "https://github.com/gfvdata-web/DiasAgradaveisMunicipio/commit/ee28adf19557edeac72c4bb69b1084c81eb905cc"
+          },
           {
             "data": "2026-11-15T00:49:22Z",
             "mensagem": "Dias de clima agradável por município com dados do INMET",
@@ -3950,6 +3883,10 @@
           },
           {
             "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
             "visitantes": 0
           }
         ]
@@ -4141,6 +4078,10 @@
           },
           {
             "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
             "visitantes": 0
           }
         ]
@@ -4347,6 +4288,10 @@
           {
             "data": "2026-12-10",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
           }
         ]
       }
