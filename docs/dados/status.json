@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-12T12:00:57.893213+00:00",
+    "gerado_em": "2026-12-12T15:01:11.045481+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -597,7 +597,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 12,
+        "visitantes_unicos": 18,
         "serie_diaria": [
           {
             "data": "2026-11-12",
@@ -721,7 +721,7 @@
           },
           {
             "data": "2026-12-12",
-            "visitantes": 0
+            "visitantes": 6
           }
         ]
       },
@@ -923,7 +923,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 8,
+        "visitantes_unicos": 14,
         "serie_diaria": [
           {
             "data": "2026-11-12",
@@ -1047,15 +1047,15 @@
           },
           {
             "data": "2026-12-12",
-            "visitantes": 1
+            "visitantes": 7
           }
         ]
       },
       "downloads": {
-        "total": 8,
-        "skill": 1,
-        "csv": 7,
-        "por_navegador": 8,
+        "total": 12,
+        "skill": 2,
+        "csv": 10,
+        "por_navegador": 12,
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
@@ -1177,7 +1177,7 @@
           },
           {
             "data": "2026-12-12",
-            "downloads": 1
+            "downloads": 5
           }
         ]
       }
