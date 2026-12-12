@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-12T09:01:03.067528+00:00",
+    "gerado_em": "2026-12-12T12:00:57.893213+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -596,6 +596,135 @@
         }
       },
       "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 12,
+        "serie_diaria": [
+          {
+            "data": "2026-11-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-16",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-21",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-12",
+            "visitantes": 0
+          }
+        ]
+      },
       "downloads": {
         "total": 8,
         "skill": 3,
@@ -794,7 +923,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 7,
+        "visitantes_unicos": 8,
         "serie_diaria": [
           {
             "data": "2026-11-12",
@@ -918,15 +1047,15 @@
           },
           {
             "data": "2026-12-12",
-            "visitantes": 0
+            "visitantes": 1
           }
         ]
       },
       "downloads": {
-        "total": 7,
+        "total": 8,
         "skill": 1,
-        "csv": 6,
-        "por_navegador": 7,
+        "csv": 7,
+        "por_navegador": 8,
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
@@ -1048,7 +1177,7 @@
           },
           {
             "data": "2026-12-12",
-            "downloads": 0
+            "downloads": 1
           }
         ]
       }
@@ -1063,19 +1192,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-11T10:51:52Z",
-        "mensagem": "Dados de mercado em 2026-12-11",
-        "sha": "39ea3cb",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/39ea3cb7fda1dd72a020e58665bfe7eecbcd9fdd"
+        "data": "2026-12-12T11:01:30Z",
+        "mensagem": "Dados de mercado em 2026-12-12",
+        "sha": "c7326bb",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c7326bbf22a4b703630559aa41232a060a4a8c75"
       },
       "ultima_execucao_pipeline": {
-        "id": 48766106687,
+        "id": 48965174737,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-11T10:41:52Z",
-        "atualizado_em": "2026-12-11T10:51:55Z",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48766106687"
+        "criado_em": "2026-12-12T10:49:01Z",
+        "atualizado_em": "2026-12-12T11:01:35Z",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48965174737"
       },
       "site_no_ar": {
         "ok": true,
@@ -1092,6 +1221,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 48965174737,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-12T10:49:01Z",
+              "atualizado_em": "2026-12-12T11:01:35Z",
+              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48965174737",
+              "duracao_s": 754
+            },
             {
               "id": 48766106687,
               "evento": "schedule",
@@ -1231,26 +1370,16 @@
               "atualizado_em": "2026-11-24T05:14:54Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/45330535724",
               "duracao_s": 725
-            },
-            {
-              "id": 44852568743,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-21T01:51:03Z",
-              "atualizado_em": "2026-11-21T02:04:33Z",
-              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/44852568743",
-              "duracao_s": 810
             }
           ],
           "ultimo_sucesso": {
-            "id": 48766106687,
+            "id": 48965174737,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-11T10:41:52Z",
-            "atualizado_em": "2026-12-11T10:51:55Z",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48766106687"
+            "criado_em": "2026-12-12T10:49:01Z",
+            "atualizado_em": "2026-12-12T11:01:35Z",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48965174737"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1294,6 +1423,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-12T11:01:30Z",
+            "mensagem": "Dados de mercado em 2026-12-12",
+            "sha": "c7326bb",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c7326bbf22a4b703630559aa41232a060a4a8c75"
+          },
+          {
             "data": "2026-12-11T10:51:52Z",
             "mensagem": "Dados de mercado em 2026-12-11",
             "sha": "39ea3cb",
@@ -1316,12 +1451,6 @@
             "mensagem": "Dados de mercado em 2026-12-08",
             "sha": "9316c38",
             "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/9316c38eb49652615397dfe88cca88492d84309a"
-          },
-          {
-            "data": "2026-12-05T02:52:05Z",
-            "mensagem": "Dados de mercado em 2026-12-05",
-            "sha": "ac66a9a",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/ac66a9a392044c0c6e8d3cde0ab1067061dea198"
           }
         ],
         "deploy_pages": null
@@ -3748,7 +3877,136 @@
         ],
         "deploy_pages": null
       },
-      "alertas": []
+      "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 9,
+        "serie_diaria": [
+          {
+            "data": "2026-11-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-14",
+            "visitantes": 3
+          },
+          {
+            "data": "2026-11-15",
+            "visitantes": 3
+          },
+          {
+            "data": "2026-11-16",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-18",
+            "visitantes": 2
+          },
+          {
+            "data": "2026-11-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-21",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-12",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "publico_brasileirao",
