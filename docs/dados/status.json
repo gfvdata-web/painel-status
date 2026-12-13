@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-13T12:00:58.648353+00:00",
+    "gerado_em": "2026-12-13T15:01:00.174027+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -726,10 +726,10 @@
         ]
       },
       "downloads": {
-        "total": 10,
+        "total": 11,
         "skill": 4,
-        "csv": 6,
-        "por_navegador": 10,
+        "csv": 7,
+        "por_navegador": 11,
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
@@ -851,7 +851,7 @@
           },
           {
             "data": "2026-12-13",
-            "downloads": 0
+            "downloads": 1
           }
         ]
       }
@@ -1052,10 +1052,10 @@
         ]
       },
       "downloads": {
-        "total": 20,
+        "total": 21,
         "skill": 4,
-        "csv": 16,
-        "por_navegador": 20,
+        "csv": 17,
+        "por_navegador": 21,
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
@@ -1177,7 +1177,7 @@
           },
           {
             "data": "2026-12-13",
-            "downloads": 1
+            "downloads": 2
           }
         ]
       }
