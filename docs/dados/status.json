@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-13T00:00:59.590853+00:00",
+    "gerado_em": "2026-12-13T03:01:00.414697+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -196,6 +196,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -388,6 +392,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       },
@@ -399,10 +407,6 @@
         "por_script": 1,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-13",
-            "downloads": 2
-          },
           {
             "data": "2026-11-14",
             "downloads": 0
@@ -517,6 +521,10 @@
           },
           {
             "data": "2026-12-12",
+            "downloads": 0
+          },
+          {
+            "data": "2026-12-13",
             "downloads": 0
           }
         ]
@@ -710,6 +718,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 10
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       },
@@ -721,10 +733,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-13",
-            "downloads": 0
-          },
           {
             "data": "2026-11-14",
             "downloads": 0
@@ -840,6 +848,10 @@
           {
             "data": "2026-12-12",
             "downloads": 2
+          },
+          {
+            "data": "2026-12-13",
+            "downloads": 0
           }
         ]
       }
@@ -1032,6 +1044,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 20
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       },
@@ -1043,10 +1059,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-13",
-            "downloads": 0
-          },
           {
             "data": "2026-11-14",
             "downloads": 0
@@ -1162,6 +1174,10 @@
           {
             "data": "2026-12-12",
             "downloads": 12
+          },
+          {
+            "data": "2026-12-13",
+            "downloads": 0
           }
         ]
       }
@@ -1563,6 +1579,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -1577,19 +1597,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-12T02:28:45Z",
-        "mensagem": "Atualiza partidas em 2026-12-12T02:28Z",
-        "sha": "e0e7fdd",
-        "url": "https://github.com/gfvdata-web/chess-tracking/commit/e0e7fdd871cf1fcba7c0192f936b1f2e001ac610"
+        "data": "2026-12-13T01:10:33Z",
+        "mensagem": "Atualiza partidas em 2026-12-13T01:10Z",
+        "sha": "fdf9d34",
+        "url": "https://github.com/gfvdata-web/chess-tracking/commit/fdf9d34f4ee9fe361e3149b47527f51c2e80cb6c"
       },
       "ultima_execucao_pipeline": {
-        "id": 48919264224,
+        "id": 49049534262,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-12T02:27:17Z",
-        "atualizado_em": "2026-12-12T02:28:50Z",
-        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48919264224"
+        "criado_em": "2026-12-13T01:09:12Z",
+        "atualizado_em": "2026-12-13T01:10:38Z",
+        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49049534262"
       },
       "site_no_ar": {
         "ok": true,
@@ -1606,6 +1626,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 49049534262,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-13T01:09:12Z",
+              "atualizado_em": "2026-12-13T01:10:38Z",
+              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49049534262",
+              "duracao_s": 86
+            },
             {
               "id": 48919264224,
               "evento": "schedule",
@@ -1745,26 +1775,16 @@
               "atualizado_em": "2026-11-27T18:58:33Z",
               "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/46053225831",
               "duracao_s": 64
-            },
-            {
-              "id": 45880153744,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-26T18:59:08Z",
-              "atualizado_em": "2026-11-26T19:00:10Z",
-              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/45880153744",
-              "duracao_s": 62
             }
           ],
           "ultimo_sucesso": {
-            "id": 48919264224,
+            "id": 49049534262,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-12T02:27:17Z",
-            "atualizado_em": "2026-12-12T02:28:50Z",
-            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48919264224"
+            "criado_em": "2026-12-13T01:09:12Z",
+            "atualizado_em": "2026-12-13T01:10:38Z",
+            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49049534262"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1816,6 +1836,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-13T01:10:33Z",
+            "mensagem": "Atualiza partidas em 2026-12-13T01:10Z",
+            "sha": "fdf9d34",
+            "url": "https://github.com/gfvdata-web/chess-tracking/commit/fdf9d34f4ee9fe361e3149b47527f51c2e80cb6c"
+          },
+          {
             "data": "2026-12-12T02:28:45Z",
             "mensagem": "Atualiza partidas em 2026-12-12T02:28Z",
             "sha": "e0e7fdd",
@@ -1838,20 +1864,14 @@
             "mensagem": "Atualiza partidas em 2026-12-08T21:22Z",
             "sha": "1728818",
             "url": "https://github.com/gfvdata-web/chess-tracking/commit/17288188e213209fb4216d981b1d1ef51f9305cd"
-          },
-          {
-            "data": "2026-12-07T22:52:15Z",
-            "mensagem": "Atualiza partidas em 2026-12-07T22:52Z",
-            "sha": "6e615ac",
-            "url": "https://github.com/gfvdata-web/chess-tracking/commit/6e615acf71d9280b35e0aa41218b4061ec800185"
           }
         ],
         "deploy_pages": {
           "status": "completed",
           "conclusao": "success",
-          "criado_em": "2026-12-12T02:28:48Z",
-          "atualizado_em": "2026-12-12T02:29:33Z",
-          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/48919413818"
+          "criado_em": "2026-12-13T01:10:36Z",
+          "atualizado_em": "2026-12-13T01:11:19Z",
+          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49049662364"
         }
       },
       "alertas": [],
@@ -1977,6 +1997,10 @@
           },
           {
             "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
             "visitantes": 0
           }
         ]
@@ -2431,6 +2455,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -2619,6 +2647,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -2782,6 +2814,10 @@
           },
           {
             "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
             "visitantes": 0
           }
         ]
@@ -2980,6 +3016,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -3161,6 +3201,10 @@
           },
           {
             "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
             "visitantes": 0
           }
         ]
@@ -3401,6 +3445,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -3576,6 +3624,10 @@
           },
           {
             "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
             "visitantes": 0
           }
         ]
@@ -3780,6 +3832,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
@@ -3943,6 +3999,10 @@
           },
           {
             "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
             "visitantes": 0
           }
         ]
@@ -4134,6 +4194,10 @@
           },
           {
             "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
             "visitantes": 0
           }
         ]
@@ -4340,6 +4404,10 @@
           {
             "data": "2026-12-12",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
           }
         ]
       }
