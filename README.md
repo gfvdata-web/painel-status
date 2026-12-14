@@ -382,7 +382,7 @@ em vez de apagar os números. Site sem `contagem_url` fica sem o bloco.
 ## Sites monitorados
 
 A lista que o painel usa é `src/config.py` (`SITES`; os campos de cada entrada estão
-descritos na docstring do arquivo). Hoje são vinte e um:
+descritos na docstring do arquivo). Hoje são vinte e dois:
 
 | Site | Repositório | Página | O que é |
 |------|-------------|--------|---------|
@@ -406,6 +406,7 @@ descritos na docstring do arquivo). Hoje são vinte e um:
 | Dias de clima agradável | [`DiasAgradaveisMunicipio`](https://github.com/gfvdata-web/DiasAgradaveisMunicipio) | [mapa](https://climaagradavel.gfvdata.com/) | Dias de clima agradável por município com dados do INMET (2025 e 2026). Worker só de assets; `caminho_dados` é `docs/dados`, refeito todo mês pelo `atualizar-dados.yml` (sem workflow cadastrado: com coleta mensal, o alerta "sem coleta há N dias" ficaria aceso) |
 | Público no Brasileirão | [`PublicoBrasileirao`](https://github.com/gfvdata-web/PublicoBrasileirao) | [site](https://publico.gfvdata.com/) | Público da Série A 2026 por mandante, dia da semana e horário, com ocupação do estádio (borderôs da CBF). Worker só de assets; `caminho_dados` é `docs/data`, refeito às terças e sextas pelo `atualizar-dados.yml` (sem workflow cadastrado: o intervalo sexta→terça acenderia o alerta de 4 dias) |
 | Esportes para assistir | [`SportToWatch`](https://github.com/gfvdata-web/SportToWatch) | [agenda](https://esportes.gfvdata.com/) | Dia e hora dos jogos do Cruzeiro, das sessões da F1 e dos jogos de CS2 dos times brasileiros, com app Android e widget. Worker + D1 sem Cron (atualiza sob demanda); `caminho_dados` é `docs/` (assets) |
+| Boletim do Cruzeiro | [`BoletimCruzeiro`](https://github.com/gfvdata-web/BoletimCruzeiro) (privado) | [boletim](https://boletimcruzeiro.gfvdata.com/) | Boletim diário do Cruzeiro pronto para copiar no WhatsApp (e semanal da base aos domingos), escrito pela tarefa agendada local do Claude às 21h30. Worker + KV, sem Cron; `caminho_dados` é `site/` (assets) e o frescor vem do "Período coberto" (`json_meta_url` = `/api/meta.json`) |
 | Notas fiscais | `notas-monitor` (git só local, fora do GitHub) | [notas](https://notas.gfvdata.com/) | Tabela das notas fiscais enviadas pelo Form. Todo o site exige login (a raiz redireciona para `/entrar`, que responde 200). `github: False`: o painel não consulta a API do GitHub, o card mostra só "site no ar" e não tem link do repositório |
 | Painel de IA | [`painel-ia`](https://github.com/gfvdata-web/painel-ia) (privado) | [painel](https://ia.gfvdata.com/) | Uso de tokens e limites do Claude. Todo o site exige login: a raiz responde 401 com a página de login, e `site_no_ar` conta 401 como no ar. Dados no D1, enviados pelo coletor local; `caminho_dados` é `docs/` (assets) |
 | gfvdata.com | [`site-raiz`](https://github.com/gfvdata-web/site-raiz) | [site](https://www.gfvdata.com/) | Página raiz do domínio. Worker de estáticos; `caminho_dados` é `docs/` |

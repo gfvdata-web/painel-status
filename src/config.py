@@ -474,6 +474,28 @@ SITES = [
         "github": True,
     },
     {
+        "slug": "boletim_cruzeiro",
+        "nome": "Boletim do Cruzeiro",
+        "repo": "BoletimCruzeiro",
+        "pages_url": "https://boletimcruzeiro.gfvdata.com/",
+        # Os boletins vivem no KV, escritos pela tarefa agendada local do Claude (21h30;
+        # atrasada, roda quando o PC liga). Sem commit diário: o frescor real é o "Período
+        # coberto" (/api/meta.json = primeiro e último boletim diário). caminho_dados = assets.
+        "caminho_dados": "site",
+        "branch_dados": None,
+        "workflow_arquivo": None,
+        "json_meta_url": "https://boletimcruzeiro.gfvdata.com/api/meta.json",
+        "form_url": None,
+        "form_rotulo": None,
+        "destaque": False,
+        "pipeline_bolao": False,
+        "pipeline_forms": None,
+        "categoria": None,
+        "na_lista": True,
+        "contagem_url": None,
+        "github": True,
+    },
+    {
         "slug": "notas_fiscais",
         "nome": "Notas fiscais",
         # Git só local, sem repo no GitHub (github=False): o card mostra só "site no ar".
