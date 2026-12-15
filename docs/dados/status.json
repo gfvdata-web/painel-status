@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-15T15:01:11.612882+00:00",
+    "gerado_em": "2026-12-15T15:14:19.998684+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1198,13 +1198,13 @@
         "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c7326bbf22a4b703630559aa41232a060a4a8c75"
       },
       "ultima_execucao_pipeline": {
-        "id": 48965174737,
+        "id": 49572124760,
         "evento": "schedule",
-        "status": "completed",
-        "conclusao": "success",
-        "criado_em": "2026-12-12T10:49:01Z",
-        "atualizado_em": "2026-12-12T11:01:35Z",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48965174737"
+        "status": "in_progress",
+        "conclusao": null,
+        "criado_em": "2026-12-15T15:09:37Z",
+        "atualizado_em": "2026-12-15T15:09:41Z",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49572124760"
       },
       "site_no_ar": {
         "ok": true,
@@ -1221,6 +1221,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 49572124760,
+              "evento": "schedule",
+              "status": "in_progress",
+              "conclusao": null,
+              "criado_em": "2026-12-15T15:09:37Z",
+              "atualizado_em": "2026-12-15T15:09:41Z",
+              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49572124760",
+              "duracao_s": null
+            },
             {
               "id": 48965174737,
               "evento": "schedule",
@@ -1360,16 +1370,6 @@
               "atualizado_em": "2026-11-25T04:04:56Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/45542776068",
               "duracao_s": 836
-            },
-            {
-              "id": 45330535724,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-24T05:02:49Z",
-              "atualizado_em": "2026-11-24T05:14:54Z",
-              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/45330535724",
-              "duracao_s": 725
             }
           ],
           "ultimo_sucesso": {
@@ -1397,27 +1397,23 @@
             },
             {
               "nome": "Coletar",
-              "conclusao": "success"
+              "conclusao": "in_progress"
             },
             {
               "nome": "Validar o que foi coletado",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Commitar se algo mudou",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Post Run actions/setup-python@v7",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Post Run actions/checkout@v7",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Complete job",
-              "conclusao": "success"
+              "conclusao": "pending"
             }
           ]
         },
@@ -2332,7 +2328,136 @@
           }
         ]
       },
-      "historico_arquivo": "dados/historico/plants_care.json"
+      "historico_arquivo": "dados/historico/plants_care.json",
+      "acesso": {
+        "visitantes_unicos": 15,
+        "serie_diaria": [
+          {
+            "data": "2026-11-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-16",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-18",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-19",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-20",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-21",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 2
+          },
+          {
+            "data": "2026-12-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-15",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "eleicoes_2026",
