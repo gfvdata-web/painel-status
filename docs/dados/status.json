@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-15T15:14:19.998684+00:00",
+    "gerado_em": "2026-12-15T18:01:06.354155+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1192,18 +1192,18 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-12T11:01:30Z",
-        "mensagem": "Dados de mercado em 2026-12-12",
-        "sha": "c7326bb",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/c7326bbf22a4b703630559aa41232a060a4a8c75"
+        "data": "2026-12-15T15:19:57Z",
+        "mensagem": "Dados de mercado em 2026-12-15",
+        "sha": "5c34008",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/5c340086f72aacea8ad665b027e614d35a04b047"
       },
       "ultima_execucao_pipeline": {
         "id": 49572124760,
         "evento": "schedule",
-        "status": "in_progress",
-        "conclusao": null,
+        "status": "completed",
+        "conclusao": "success",
         "criado_em": "2026-12-15T15:09:37Z",
-        "atualizado_em": "2026-12-15T15:09:41Z",
+        "atualizado_em": "2026-12-15T15:20:01Z",
         "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49572124760"
       },
       "site_no_ar": {
@@ -1224,12 +1224,12 @@
             {
               "id": 49572124760,
               "evento": "schedule",
-              "status": "in_progress",
-              "conclusao": null,
+              "status": "completed",
+              "conclusao": "success",
               "criado_em": "2026-12-15T15:09:37Z",
-              "atualizado_em": "2026-12-15T15:09:41Z",
+              "atualizado_em": "2026-12-15T15:20:01Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49572124760",
-              "duracao_s": null
+              "duracao_s": 624
             },
             {
               "id": 48965174737,
@@ -1373,13 +1373,13 @@
             }
           ],
           "ultimo_sucesso": {
-            "id": 48965174737,
+            "id": 49572124760,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-12T10:49:01Z",
-            "atualizado_em": "2026-12-12T11:01:35Z",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/48965174737"
+            "criado_em": "2026-12-15T15:09:37Z",
+            "atualizado_em": "2026-12-15T15:20:01Z",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49572124760"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1397,27 +1397,37 @@
             },
             {
               "nome": "Coletar",
-              "conclusao": "in_progress"
+              "conclusao": "success"
             },
             {
               "nome": "Validar o que foi coletado",
-              "conclusao": "pending"
+              "conclusao": "success"
             },
             {
               "nome": "Commitar se algo mudou",
-              "conclusao": "pending"
+              "conclusao": "success"
             },
             {
               "nome": "Post Run actions/setup-python@v7",
-              "conclusao": "pending"
+              "conclusao": "success"
             },
             {
               "nome": "Post Run actions/checkout@v7",
-              "conclusao": "pending"
+              "conclusao": "success"
+            },
+            {
+              "nome": "Complete job",
+              "conclusao": "success"
             }
           ]
         },
         "commits_dados": [
+          {
+            "data": "2026-12-15T15:19:57Z",
+            "mensagem": "Dados de mercado em 2026-12-15",
+            "sha": "5c34008",
+            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/5c340086f72aacea8ad665b027e614d35a04b047"
+          },
           {
             "data": "2026-12-12T11:01:30Z",
             "mensagem": "Dados de mercado em 2026-12-12",
@@ -1441,12 +1451,6 @@
             "mensagem": "Dados de mercado em 2026-12-09",
             "sha": "fa5f971",
             "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/fa5f971b0f9d668fc3711279af2914aa2a1a9589"
-          },
-          {
-            "data": "2026-12-08T07:06:26Z",
-            "mensagem": "Dados de mercado em 2026-12-08",
-            "sha": "9316c38",
-            "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/9316c38eb49652615397dfe88cca88492d84309a"
           }
         ],
         "deploy_pages": null
@@ -3318,136 +3322,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 13,
-        "serie_diaria": [
-          {
-            "data": "2026-11-15",
-            "visitantes": 2
-          },
-          {
-            "data": "2026-11-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-18",
-            "visitantes": 3
-          },
-          {
-            "data": "2026-11-19",
-            "visitantes": 2
-          },
-          {
-            "data": "2026-11-20",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-07",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-13",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-14",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-15",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "radar_precos",
@@ -3707,7 +3582,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 54,
+        "visitantes_unicos": 55,
         "serie_diaria": [
           {
             "data": "2026-11-15",
@@ -3831,7 +3706,7 @@
           },
           {
             "data": "2026-12-15",
-            "visitantes": 2
+            "visitantes": 3
           }
         ]
       }
@@ -4236,7 +4111,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 6,
+        "visitantes_unicos": 7,
         "serie_diaria": [
           {
             "data": "2026-11-15",
@@ -4360,7 +4235,7 @@
           },
           {
             "data": "2026-12-15",
-            "visitantes": 0
+            "visitantes": 1
           }
         ]
       }
