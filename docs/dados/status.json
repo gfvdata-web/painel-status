@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-16T15:01:07.024942+00:00",
+    "gerado_em": "2026-12-16T18:01:01.412537+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -3711,7 +3711,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 55,
+        "visitantes_unicos": 56,
         "serie_diaria": [
           {
             "data": "2026-11-16",
@@ -3835,7 +3835,7 @@
           },
           {
             "data": "2026-12-16",
-            "visitantes": 0
+            "visitantes": 1
           }
         ]
       }
