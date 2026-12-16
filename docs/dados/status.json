@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-16T19:15:32.766560+00:00",
+    "gerado_em": "2026-12-16T21:01:06.071959+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1597,19 +1597,19 @@
       "na_lista": true,
       "github": true,
       "ultimo_commit_dados": {
-        "data": "2026-12-16T04:20:10Z",
-        "mensagem": "Atualiza partidas em 2026-12-16T04:20Z",
-        "sha": "f317e2a",
-        "url": "https://github.com/gfvdata-web/chess-tracking/commit/f317e2ac6a4add4c2dd93a3f2c1cee8d2dadb6ee"
+        "data": "2026-12-16T19:27:40Z",
+        "mensagem": "Atualiza partidas em 2026-12-16T19:27Z",
+        "sha": "76915f2",
+        "url": "https://github.com/gfvdata-web/chess-tracking/commit/76915f2ea7e907987cba5c5066a4a51a10e4485c"
       },
       "ultima_execucao_pipeline": {
-        "id": 49717163715,
+        "id": 49884386469,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-16T04:18:31Z",
-        "atualizado_em": "2026-12-16T04:20:16Z",
-        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49717163715"
+        "criado_em": "2026-12-16T19:26:31Z",
+        "atualizado_em": "2026-12-16T19:27:46Z",
+        "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49884386469"
       },
       "site_no_ar": {
         "ok": true,
@@ -1626,6 +1626,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 49884386469,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-16T19:26:31Z",
+              "atualizado_em": "2026-12-16T19:27:46Z",
+              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49884386469",
+              "duracao_s": 75
+            },
             {
               "id": 49717163715,
               "evento": "schedule",
@@ -1765,26 +1775,16 @@
               "atualizado_em": "2026-12-02T06:55:46Z",
               "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/46828187453",
               "duracao_s": 142
-            },
-            {
-              "id": 46527936947,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-30T22:31:25Z",
-              "atualizado_em": "2026-11-30T22:32:31Z",
-              "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/46527936947",
-              "duracao_s": 66
             }
           ],
           "ultimo_sucesso": {
-            "id": 49717163715,
+            "id": 49884386469,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-16T04:18:31Z",
-            "atualizado_em": "2026-12-16T04:20:16Z",
-            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49717163715"
+            "criado_em": "2026-12-16T19:26:31Z",
+            "atualizado_em": "2026-12-16T19:27:46Z",
+            "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49884386469"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -1836,6 +1836,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-16T19:27:40Z",
+            "mensagem": "Atualiza partidas em 2026-12-16T19:27Z",
+            "sha": "76915f2",
+            "url": "https://github.com/gfvdata-web/chess-tracking/commit/76915f2ea7e907987cba5c5066a4a51a10e4485c"
+          },
+          {
             "data": "2026-12-16T04:20:10Z",
             "mensagem": "Atualiza partidas em 2026-12-16T04:20Z",
             "sha": "f317e2a",
@@ -1858,20 +1864,14 @@
             "mensagem": "Atualiza partidas em 2026-12-13T01:10Z",
             "sha": "fdf9d34",
             "url": "https://github.com/gfvdata-web/chess-tracking/commit/fdf9d34f4ee9fe361e3149b47527f51c2e80cb6c"
-          },
-          {
-            "data": "2026-12-12T02:28:45Z",
-            "mensagem": "Atualiza partidas em 2026-12-12T02:28Z",
-            "sha": "e0e7fdd",
-            "url": "https://github.com/gfvdata-web/chess-tracking/commit/e0e7fdd871cf1fcba7c0192f936b1f2e001ac610"
           }
         ],
         "deploy_pages": {
           "status": "completed",
           "conclusao": "success",
-          "criado_em": "2026-12-16T04:20:13Z",
-          "atualizado_em": "2026-12-16T04:21:06Z",
-          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49717393769"
+          "criado_em": "2026-12-16T19:27:43Z",
+          "atualizado_em": "2026-12-16T19:28:31Z",
+          "url": "https://github.com/gfvdata-web/chess-tracking/actions/runs/49884634407"
         }
       },
       "alertas": [],
@@ -2018,19 +2018,19 @@
       "form_url": "https://forms.gle/y3uXaukJXmP9GMED7",
       "form_rotulo": "Enviar fotos",
       "ultimo_commit_dados": {
-        "data": "2026-12-16T06:52:00Z",
-        "mensagem": "dados: leituras do esp32-01 até 2026-12-16T06:37",
-        "sha": "6ee9f82",
-        "url": "https://github.com/gfvdata-web/PlantsCare/commit/6ee9f821118b45d0c5876c1e2758f684a137552a"
+        "data": "2026-12-16T19:44:10Z",
+        "mensagem": "dados: leituras do esp32-01 até 2026-12-16T19:37",
+        "sha": "9a812f6",
+        "url": "https://github.com/gfvdata-web/PlantsCare/commit/9a812f6426d47a1d66040322ee3ab8ba55eaa6c2"
       },
       "ultima_execucao_pipeline": {
-        "id": 49738535736,
+        "id": 49887991886,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-16T06:51:40Z",
-        "atualizado_em": "2026-12-16T06:52:32Z",
-        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49738535736"
+        "criado_em": "2026-12-16T19:43:53Z",
+        "atualizado_em": "2026-12-16T19:44:40Z",
+        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49887991886"
       },
       "site_no_ar": {
         "ok": true,
@@ -2047,6 +2047,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 49887991886,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-16T19:43:53Z",
+              "atualizado_em": "2026-12-16T19:44:40Z",
+              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49887991886",
+              "duracao_s": 47
+            },
             {
               "id": 49738535736,
               "evento": "schedule",
@@ -2186,26 +2196,16 @@
               "atualizado_em": "2026-12-07T23:29:10Z",
               "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47944677116",
               "duracao_s": 51
-            },
-            {
-              "id": 47788319021,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-12-07T09:16:45Z",
-              "atualizado_em": "2026-12-07T09:17:36Z",
-              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47788319021",
-              "duracao_s": 51
             }
           ],
           "ultimo_sucesso": {
-            "id": 49738535736,
+            "id": 49887991886,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-16T06:51:40Z",
-            "atualizado_em": "2026-12-16T06:52:32Z",
-            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49738535736"
+            "criado_em": "2026-12-16T19:43:53Z",
+            "atualizado_em": "2026-12-16T19:44:40Z",
+            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49887991886"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -2257,6 +2257,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-16T19:44:10Z",
+            "mensagem": "dados: leituras do esp32-01 até 2026-12-16T19:37",
+            "sha": "9a812f6",
+            "url": "https://github.com/gfvdata-web/PlantsCare/commit/9a812f6426d47a1d66040322ee3ab8ba55eaa6c2"
+          },
+          {
             "data": "2026-12-16T06:52:00Z",
             "mensagem": "dados: leituras do esp32-01 até 2026-12-16T06:37",
             "sha": "6ee9f82",
@@ -2279,12 +2285,6 @@
             "mensagem": "dados: leituras do esp32-01 até 2026-12-14T01:22",
             "sha": "93fcbcd",
             "url": "https://github.com/gfvdata-web/PlantsCare/commit/93fcbcdc8107bcbc1dc4862ee0a28718978d160e"
-          },
-          {
-            "data": "2026-12-13T07:14:08Z",
-            "mensagem": "dados: leituras do esp32-01 até 2026-12-13T07:07",
-            "sha": "fa798dd",
-            "url": "https://github.com/gfvdata-web/PlantsCare/commit/fa798dd7f666acfde5709ad2f6bf23c81477258d"
           }
         ],
         "deploy_pages": null
@@ -3324,7 +3324,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 15,
+        "visitantes_unicos": 16,
         "serie_diaria": [
           {
             "data": "2026-11-16",
@@ -3448,7 +3448,7 @@
           },
           {
             "data": "2026-12-16",
-            "visitantes": 1
+            "visitantes": 2
           }
         ]
       }
