@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-17T00:01:08.985375+00:00",
+    "gerado_em": "2026-12-17T01:41:10.666381+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1182,13 +1182,13 @@
         "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/50b110c6665b972a534e701152c0f7c43cbfc181"
       },
       "ultima_execucao_pipeline": {
-        "id": 49763001246,
+        "id": 49952413078,
         "evento": "schedule",
-        "status": "completed",
-        "conclusao": "success",
-        "criado_em": "2026-12-16T09:21:58Z",
-        "atualizado_em": "2026-12-16T09:35:57Z",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49763001246"
+        "status": "in_progress",
+        "conclusao": null,
+        "criado_em": "2026-12-17T01:38:49Z",
+        "atualizado_em": "2026-12-17T01:38:53Z",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49952413078"
       },
       "site_no_ar": {
         "ok": true,
@@ -1205,6 +1205,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 49952413078,
+              "evento": "schedule",
+              "status": "in_progress",
+              "conclusao": null,
+              "criado_em": "2026-12-17T01:38:49Z",
+              "atualizado_em": "2026-12-17T01:38:53Z",
+              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/49952413078",
+              "duracao_s": null
+            },
             {
               "id": 49763001246,
               "evento": "schedule",
@@ -1344,16 +1354,6 @@
               "atualizado_em": "2026-11-27T03:33:25Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/45933625742",
               "duracao_s": 757
-            },
-            {
-              "id": 45747854162,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-11-26T03:16:30Z",
-              "atualizado_em": "2026-11-26T03:26:40Z",
-              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/45747854162",
-              "duracao_s": 610
             }
           ],
           "ultimo_sucesso": {
@@ -1381,27 +1381,23 @@
             },
             {
               "nome": "Coletar",
-              "conclusao": "success"
+              "conclusao": "in_progress"
             },
             {
               "nome": "Validar o que foi coletado",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Commitar se algo mudou",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Post Run actions/setup-python@v7",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Post Run actions/checkout@v7",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Complete job",
-              "conclusao": "success"
+              "conclusao": "pending"
             }
           ]
         },
@@ -1994,19 +1990,19 @@
       "form_url": "https://forms.gle/y3uXaukJXmP9GMED7",
       "form_rotulo": "Enviar fotos",
       "ultimo_commit_dados": {
-        "data": "2026-12-16T19:44:10Z",
-        "mensagem": "dados: leituras do esp32-01 até 2026-12-16T19:37",
-        "sha": "9a812f6",
-        "url": "https://github.com/gfvdata-web/PlantsCare/commit/9a812f6426d47a1d66040322ee3ab8ba55eaa6c2"
+        "data": "2026-12-17T01:13:55Z",
+        "mensagem": "dados: leituras do esp32-01 até 2026-12-16T22:07",
+        "sha": "f279dc3",
+        "url": "https://github.com/gfvdata-web/PlantsCare/commit/f279dc3b048349e068ac6268d0b68515e0904519"
       },
       "ultima_execucao_pipeline": {
-        "id": 49887991886,
+        "id": 49948671700,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-16T19:43:53Z",
-        "atualizado_em": "2026-12-16T19:44:40Z",
-        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49887991886"
+        "criado_em": "2026-12-17T01:13:37Z",
+        "atualizado_em": "2026-12-17T01:14:27Z",
+        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49948671700"
       },
       "site_no_ar": {
         "ok": true,
@@ -2023,6 +2019,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 49948671700,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-17T01:13:37Z",
+              "atualizado_em": "2026-12-17T01:14:27Z",
+              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49948671700",
+              "duracao_s": 50
+            },
             {
               "id": 49887991886,
               "evento": "schedule",
@@ -2162,26 +2168,16 @@
               "atualizado_em": "2026-12-08T09:12:27Z",
               "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/48026865340",
               "duracao_s": 55
-            },
-            {
-              "id": 47944677116,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-12-07T23:28:19Z",
-              "atualizado_em": "2026-12-07T23:29:10Z",
-              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/47944677116",
-              "duracao_s": 51
             }
           ],
           "ultimo_sucesso": {
-            "id": 49887991886,
+            "id": 49948671700,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-16T19:43:53Z",
-            "atualizado_em": "2026-12-16T19:44:40Z",
-            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49887991886"
+            "criado_em": "2026-12-17T01:13:37Z",
+            "atualizado_em": "2026-12-17T01:14:27Z",
+            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/49948671700"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -2233,6 +2229,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-17T01:13:55Z",
+            "mensagem": "dados: leituras do esp32-01 até 2026-12-16T22:07",
+            "sha": "f279dc3",
+            "url": "https://github.com/gfvdata-web/PlantsCare/commit/f279dc3b048349e068ac6268d0b68515e0904519"
+          },
+          {
             "data": "2026-12-16T19:44:10Z",
             "mensagem": "dados: leituras do esp32-01 até 2026-12-16T19:37",
             "sha": "9a812f6",
@@ -2255,12 +2257,6 @@
             "mensagem": "dados: leituras do esp32-01 até 2026-12-14T16:37",
             "sha": "90c5055",
             "url": "https://github.com/gfvdata-web/PlantsCare/commit/90c50551f1fdeae0747e7f7d666183b5d1a69173"
-          },
-          {
-            "data": "2026-12-14T01:29:38Z",
-            "mensagem": "dados: leituras do esp32-01 até 2026-12-14T01:22",
-            "sha": "93fcbcd",
-            "url": "https://github.com/gfvdata-web/PlantsCare/commit/93fcbcdc8107bcbc1dc4862ee0a28718978d160e"
           }
         ],
         "deploy_pages": null
@@ -4156,7 +4152,7 @@
       },
       "periodo_publicado": {
         "inicio": "2026-12-13",
-        "fim": "2026-12-15"
+        "fim": "2026-12-16"
       },
       "site_no_ar": {
         "ok": true,
