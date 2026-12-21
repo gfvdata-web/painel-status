@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T06:01:10.288170+00:00",
+    "gerado_em": "2026-12-21T09:01:04.804848+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -2024,13 +2024,13 @@
         "url": "https://github.com/gfvdata-web/PlantsCare/commit/cb240291518f2799e63734177270ba2d00437663"
       },
       "ultima_execucao_pipeline": {
-        "id": 50710326459,
+        "id": 50757602059,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-21T01:52:23Z",
-        "atualizado_em": "2026-12-21T01:52:56Z",
-        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50710326459"
+        "criado_em": "2026-12-21T08:10:50Z",
+        "atualizado_em": "2026-12-21T08:11:15Z",
+        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50757602059"
       },
       "site_no_ar": {
         "ok": true,
@@ -2047,6 +2047,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 50757602059,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-21T08:10:50Z",
+              "atualizado_em": "2026-12-21T08:11:15Z",
+              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50757602059",
+              "duracao_s": 25
+            },
             {
               "id": 50710326459,
               "evento": "schedule",
@@ -2186,26 +2196,16 @@
               "atualizado_em": "2026-12-18T06:05:14Z",
               "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50237024756",
               "duracao_s": 53
-            },
-            {
-              "id": 50188917014,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-12-18T00:04:24Z",
-              "atualizado_em": "2026-12-18T00:05:20Z",
-              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50188917014",
-              "duracao_s": 56
             }
           ],
           "ultimo_sucesso": {
-            "id": 50710326459,
+            "id": 50757602059,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-21T01:52:23Z",
-            "atualizado_em": "2026-12-21T01:52:56Z",
-            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50710326459"
+            "criado_em": "2026-12-21T08:10:50Z",
+            "atualizado_em": "2026-12-21T08:11:15Z",
+            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50757602059"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -3502,136 +3502,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 9,
-        "serie_diaria": [
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-07",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-13",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-14",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-15",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-18",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-19",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-20",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-21",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "melhor_preco",
