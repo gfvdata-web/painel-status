@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T00:01:05.104484+00:00",
+    "gerado_em": "2026-12-21T03:01:02.278591+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -196,6 +196,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -388,6 +392,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       },
@@ -399,10 +407,6 @@
         "por_script": 1,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-21",
-            "downloads": 0
-          },
           {
             "data": "2026-11-22",
             "downloads": 0
@@ -518,6 +522,10 @@
           {
             "data": "2026-12-20",
             "downloads": 7
+          },
+          {
+            "data": "2026-12-21",
+            "downloads": 0
           }
         ]
       }
@@ -710,6 +718,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       },
@@ -721,10 +733,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-21",
-            "downloads": 0
-          },
           {
             "data": "2026-11-22",
             "downloads": 0
@@ -840,6 +848,10 @@
           {
             "data": "2026-12-20",
             "downloads": 5
+          },
+          {
+            "data": "2026-12-21",
+            "downloads": 0
           }
         ]
       }
@@ -1032,21 +1044,21 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       },
       "downloads": {
-        "total": 29,
+        "total": 30,
         "skill": 4,
-        "csv": 25,
-        "por_navegador": 29,
+        "csv": 26,
+        "por_navegador": 30,
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-21",
-            "downloads": 0
-          },
           {
             "data": "2026-11-22",
             "downloads": 0
@@ -1161,7 +1173,11 @@
           },
           {
             "data": "2026-12-20",
-            "downloads": 4
+            "downloads": 5
+          },
+          {
+            "data": "2026-12-21",
+            "downloads": 0
           }
         ]
       }
@@ -1562,6 +1578,10 @@
           },
           {
             "data": "2026-12-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
             "visitantes": 0
           }
         ]
@@ -1978,6 +1998,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -2000,13 +2024,13 @@
         "url": "https://github.com/gfvdata-web/PlantsCare/commit/cb240291518f2799e63734177270ba2d00437663"
       },
       "ultima_execucao_pipeline": {
-        "id": 50691702059,
+        "id": 50710326459,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-20T22:58:27Z",
-        "atualizado_em": "2026-12-20T22:58:54Z",
-        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50691702059"
+        "criado_em": "2026-12-21T01:52:23Z",
+        "atualizado_em": "2026-12-21T01:52:56Z",
+        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50710326459"
       },
       "site_no_ar": {
         "ok": true,
@@ -2023,6 +2047,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 50710326459,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-21T01:52:23Z",
+              "atualizado_em": "2026-12-21T01:52:56Z",
+              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50710326459",
+              "duracao_s": 33
+            },
             {
               "id": 50691702059,
               "evento": "schedule",
@@ -2162,26 +2196,16 @@
               "atualizado_em": "2026-12-18T00:05:20Z",
               "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50188917014",
               "duracao_s": 56
-            },
-            {
-              "id": 50154966230,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-12-17T20:52:28Z",
-              "atualizado_em": "2026-12-17T20:53:15Z",
-              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50154966230",
-              "duracao_s": 47
             }
           ],
           "ultimo_sucesso": {
-            "id": 50691702059,
+            "id": 50710326459,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-20T22:58:27Z",
-            "atualizado_em": "2026-12-20T22:58:54Z",
-            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50691702059"
+            "criado_em": "2026-12-21T01:52:23Z",
+            "atualizado_em": "2026-12-21T01:52:56Z",
+            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/50710326459"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -2431,6 +2455,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -2619,6 +2647,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -2783,6 +2815,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -2980,6 +3016,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -3161,6 +3201,10 @@
           },
           {
             "data": "2026-12-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
             "visitantes": 0
           }
         ]
@@ -3401,6 +3445,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -3454,7 +3502,136 @@
         ],
         "deploy_pages": null
       },
-      "alertas": []
+      "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 9,
+        "serie_diaria": [
+          {
+            "data": "2026-11-21",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-16",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-19",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "melhor_preco",
@@ -3532,7 +3709,136 @@
         ],
         "deploy_pages": null
       },
-      "alertas": []
+      "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 56,
+        "serie_diaria": [
+          {
+            "data": "2026-11-21",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-22",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-24",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-08",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-14",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-15",
+            "visitantes": 3
+          },
+          {
+            "data": "2026-12-16",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "clima_agradavel",
@@ -3694,6 +4000,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -3762,132 +4072,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 17,
-        "serie_diaria": [
-          {
-            "data": "2026-11-21",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 2
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-07",
-            "visitantes": 3
-          },
-          {
-            "data": "2026-12-08",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-11",
-            "visitantes": 7
-          },
-          {
-            "data": "2026-12-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-13",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-14",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-15",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-16",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-17",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-18",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-19",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-20",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "boletim_cruzeiro",
@@ -3906,7 +4091,7 @@
       },
       "periodo_publicado": {
         "inicio": "2026-12-13",
-        "fim": "2026-12-19"
+        "fim": "2026-12-20"
       },
       "site_no_ar": {
         "ok": true,
@@ -3924,132 +4109,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 11,
-        "serie_diaria": [
-          {
-            "data": "2026-11-21",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-22",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-23",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-11-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-02",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-07",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-09",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-10",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-12",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-13",
-            "visitantes": 3
-          },
-          {
-            "data": "2026-12-14",
-            "visitantes": 3
-          },
-          {
-            "data": "2026-12-15",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-16",
-            "visitantes": 2
-          },
-          {
-            "data": "2026-12-17",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-18",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-19",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-20",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "notas_fiscais",
@@ -4252,6 +4312,10 @@
           {
             "data": "2026-12-20",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 0
           }
         ]
       }
@@ -4415,6 +4479,10 @@
           },
           {
             "data": "2026-12-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
             "visitantes": 0
           }
         ]
