@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-24T12:01:10.362747+00:00",
+    "gerado_em": "2026-12-24T15:01:04.047145+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1052,10 +1052,10 @@
         ]
       },
       "downloads": {
-        "total": 43,
-        "skill": 5,
-        "csv": 38,
-        "por_navegador": 43,
+        "total": 45,
+        "skill": 6,
+        "csv": 39,
+        "por_navegador": 45,
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
@@ -1177,7 +1177,7 @@
           },
           {
             "data": "2026-12-24",
-            "downloads": 0
+            "downloads": 2
           }
         ]
       }
@@ -2893,7 +2893,136 @@
         ],
         "deploy_pages": null
       },
-      "alertas": []
+      "alertas": [],
+      "acesso": {
+        "visitantes_unicos": 8,
+        "serie_diaria": [
+          {
+            "data": "2026-11-24",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-25",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-27",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-28",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-29",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-11-30",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-01",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-02",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-03",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-04",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-05",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-06",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-07",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-08",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-09",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-10",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-11",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-12",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-13",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-14",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-15",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-16",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-17",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-18",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-19",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-20",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-21",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-22",
+            "visitantes": 1
+          },
+          {
+            "data": "2026-12-23",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-24",
+            "visitantes": 0
+          }
+        ]
+      }
     },
     {
       "slug": "evolucao_fotografia",
