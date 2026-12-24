@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-24T00:01:03.797732+00:00",
+    "gerado_em": "2026-12-24T01:06:18.454151+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1182,13 +1182,13 @@
         "url": "https://github.com/gfvdata-web/simulador-investimentos/commit/276b90b3961cb450bffa1a896d0cb49c861ef81c"
       },
       "ultima_execucao_pipeline": {
-        "id": 51212400275,
+        "id": 51478010716,
         "evento": "schedule",
-        "status": "completed",
-        "conclusao": "success",
-        "criado_em": "2026-12-23T00:51:00Z",
-        "atualizado_em": "2026-12-23T01:02:19Z",
-        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/51212400275"
+        "status": "in_progress",
+        "conclusao": null,
+        "criado_em": "2026-12-24T00:58:36Z",
+        "atualizado_em": "2026-12-24T00:58:55Z",
+        "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/51478010716"
       },
       "site_no_ar": {
         "ok": true,
@@ -1205,6 +1205,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 51478010716,
+              "evento": "schedule",
+              "status": "in_progress",
+              "conclusao": null,
+              "criado_em": "2026-12-24T00:58:36Z",
+              "atualizado_em": "2026-12-24T00:58:55Z",
+              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/51478010716",
+              "duracao_s": null
+            },
             {
               "id": 51212400275,
               "evento": "schedule",
@@ -1344,16 +1354,6 @@
               "atualizado_em": "2026-12-04T10:41:08Z",
               "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/47316178460",
               "duracao_s": 788
-            },
-            {
-              "id": 47199487340,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-12-03T20:46:17Z",
-              "atualizado_em": "2026-12-03T20:59:05Z",
-              "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/47199487340",
-              "duracao_s": 768
             }
           ],
           "ultimo_sucesso": {
@@ -1381,27 +1381,23 @@
             },
             {
               "nome": "Coletar",
-              "conclusao": "success"
+              "conclusao": "in_progress"
             },
             {
               "nome": "Validar o que foi coletado",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Commitar se algo mudou",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Post Run actions/setup-python@v7",
-              "conclusao": "success"
+              "conclusao": "pending"
             },
             {
               "nome": "Post Run actions/checkout@v7",
-              "conclusao": "success"
-            },
-            {
-              "nome": "Complete job",
-              "conclusao": "success"
+              "conclusao": "pending"
             }
           ]
         },
@@ -4281,7 +4277,7 @@
       },
       "periodo_publicado": {
         "inicio": "2026-12-13",
-        "fim": "2026-12-22"
+        "fim": "2026-12-23"
       },
       "site_no_ar": {
         "ok": true,
