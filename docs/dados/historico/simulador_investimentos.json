@@ -3,8 +3,17 @@
  "nome": "Simulador de investimentos",
  "workflow": "atualizar-dados.yml",
  "url_workflow": "https://github.com/gfvdata-web/simulador-investimentos/actions/workflows/atualizar-dados.yml",
- "atualizado_em": "2026-12-23T03:01:18.799763+00:00",
+ "atualizado_em": "2026-12-24T03:01:12.044629+00:00",
  "execucoes": [
+  {
+   "id": 51478010716,
+   "criado_em": "2026-12-24T00:58:36Z",
+   "evento": "schedule",
+   "conclusao": "success",
+   "duracao_s": 598,
+   "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/51478010716",
+   "avisos": []
+  },
   {
    "id": 51212400275,
    "criado_em": "2026-12-23T00:51:00Z",
