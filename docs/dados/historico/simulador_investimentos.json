@@ -3,8 +3,30 @@
  "nome": "Simulador de investimentos",
  "workflow": "atualizar-dados.yml",
  "url_workflow": "https://github.com/gfvdata-web/simulador-investimentos/actions/workflows/atualizar-dados.yml",
- "atualizado_em": "2026-12-24T03:01:12.044629+00:00",
+ "atualizado_em": "2026-12-25T03:01:22.367062+00:00",
  "execucoes": [
+  {
+   "id": 51697739869,
+   "criado_em": "2026-12-25T00:56:27Z",
+   "evento": "schedule",
+   "conclusao": "success",
+   "duracao_s": 760,
+   "url": "https://github.com/gfvdata-web/simulador-investimentos/actions/runs/51697739869",
+   "avisos": [
+    {
+     "nivel": "warning",
+     "mensagem": "B3 COTAHIST 2023: download completo na tentativa 3 (70216090 bytes)"
+    },
+    {
+     "nivel": "warning",
+     "mensagem": "B3 COTAHIST 2023: tentativa 2 caiu com 29677895 de 70216090 bytes (conexao fechada pelo servidor); retomando"
+    },
+    {
+     "nivel": "warning",
+     "mensagem": "B3 COTAHIST 2023: tentativa 1 caiu com 14927747 de 70216090 bytes (conexao fechada pelo servidor); retomando"
+    }
+   ]
+  },
   {
    "id": 51478010716,
    "criado_em": "2026-12-24T00:58:36Z",
