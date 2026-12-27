@@ -351,7 +351,7 @@ caminhos pelo prefixo `/<repo>/`.
 
 **Sites que migraram para domínio próprio na Cloudflare** (`bolaof1.gfvdata.com`,
 `meiospagamento.gfvdata.com`, `arrecadacaofederal.gfvdata.com`,
-`creditomodalidade.gfvdata.com`): lá o caminho não tem mais o prefixo `/<repo>/`, então o
+`creditomodalidade.gfvdata.com`, `chesstracking.gfvdata.com`): lá o caminho não tem mais o prefixo `/<repo>/`, então o
 snippet padrão registra `/` e as visitas novas não entram na conta do site. A correção é no
 snippet do próprio site, prefixando o caminho com o nome do repositório:
 ```html
@@ -360,7 +360,7 @@ snippet do próprio site, prefixando o caminho com o nome do repositório:
 (antes do snippet padrão). Os 3 sites de dados abertos (Meios de pagamento, Arrecadação
 federal e Crédito por modalidade) têm o prefixo desde 2026-10-18; Bolão F1, Plants Care,
 Eleições 2026 e os Workers GenAI Engineer, Como está Bilbao, Radar de Preços, Melhor Preço,
-Painel de IA e gfvdata.com, desde 2026-10-26. Onde o Worker tem Content-Security-Policy, ele
+Painel de IA e gfvdata.com, desde 2026-10-26; Chess Tracking, desde 2026-12-27. Onde o Worker tem Content-Security-Policy, ele
 precisa liberar `gc.zgo.at` e `gfvdata.goatcounter.com`.
 
 ## Contagem de downloads
@@ -391,7 +391,7 @@ descritos na docstring do arquivo). Hoje são vinte e dois:
 | Arrecadação federal | [`fonte-arrecadacao-federal`](https://github.com/gfvdata-web/fonte-arrecadacao-federal) | [painel](https://arrecadacaofederal.gfvdata.com/) | Fonte financeira (RFB) — projeto documentado no `controle-global` |
 | Crédito por modalidade | [`fonte-credito-modalidade`](https://github.com/gfvdata-web/fonte-credito-modalidade) | [painel](https://creditomodalidade.gfvdata.com/) | Fonte financeira (BCB/SGS) — projeto documentado no `controle-global` |
 | Simulador de investimentos | [`simulador-investimentos`](https://github.com/gfvdata-web/simulador-investimentos) | [simulador](https://gfvdata-web.github.io/simulador-investimentos/) | Comparação de rendimento de investimentos (bruto, líquido e real); coleta de dados oficiais em dias úteis via Actions |
-| Chess Tracking | [`chess-tracking`](https://github.com/gfvdata-web/chess-tracking) | [página](https://gfvdata-web.github.io/chess-tracking/) | Histórico de partidas no Chess.com (conta `giggsmate`) com estatísticas de rating, aberturas, ritmo, horário e gestão de tempo; coleta diária via Actions |
+| Chess Tracking | [`chess-tracking`](https://github.com/gfvdata-web/chess-tracking) | [página](https://chesstracking.gfvdata.com/) | Histórico de partidas no Chess.com (conta `giggsmate`) com estatísticas de rating, aberturas, ritmo, horário e gestão de tempo; coleta diária via Actions |
 | Plants Care | [`PlantsCare`](https://github.com/gfvdata-web/PlantsCare) (privado) | [painel](https://plantscare.gfvdata.com/) · [enviar fotos](https://forms.gle/y3uXaukJXmP9GMED7) | Acompanhamento das plantas (fichas, sensores, equipamentos). Site na Cloudflare, republicado pelo `sensor-sync.yml` (planilha do ESP32 → `data/`, de hora em hora) — é o workflow do card. Fotos pelo Google Forms → `inbox/` → `pipeline.yml` (ficha → Gemini → PDF → e-mail), com o passo a passo no card (`pipeline_forms`, ver "O que ele mostra") |
 | Eleições 2026 | [`eleicoes-2026`](https://github.com/gfvdata-web/eleicoes-2026) | [mapa](https://eleicoes2026.gfvdata.com/) | Mapa das pesquisas para governador e Senado por estado, mais a apuração. Worker de estáticos na Cloudflare (o GitHub Pages antigo segue de reserva). Publicado a cada push via `pages.yml` (sem agenda, por isso sem workflow cadastrado) |
 | Painel esportivo | [`painel-esportivo`](https://github.com/gfvdata-web/painel-esportivo) | [painel](https://gfvdata-web.github.io/painel-esportivo/) | Histórico esportivo (Strava + Samsung Health) com dados cifrados. Os dados só existem no branch `gh-pages` (publicados à mão por `scripts/publicar.mjs`), daí `branch_dados: "gh-pages"` |

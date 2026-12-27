@@ -165,7 +165,8 @@ SITES = [
         "slug": "chess_tracking",
         "nome": "Chess Tracking",
         "repo": "chess-tracking",
-        "pages_url": "https://gfvdata-web.github.io/chess-tracking/",
+        # Cloudflare Pages (projeto chess-tracking), desde 2026-12-27.
+        "pages_url": "https://chesstracking.gfvdata.com/",
         "caminho_dados": "docs/dados",
         "branch_dados": None,
         "workflow_arquivo": "atualizar-partidas.yml",
