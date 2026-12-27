@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-27T09:01:07.530616+00:00",
+    "gerado_em": "2026-12-27T12:01:29.015869+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -75,7 +75,7 @@
       },
       "historico_arquivo": "dados/historico/bolao_f1.json",
       "acesso": {
-        "visitantes_unicos": 57,
+        "visitantes_unicos": 58,
         "serie_diaria": [
           {
             "data": "2026-11-27",
@@ -199,7 +199,7 @@
           },
           {
             "data": "2026-12-27",
-            "visitantes": 0
+            "visitantes": 1
           }
         ]
       }
