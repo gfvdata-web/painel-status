@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-27T00:01:06.754623+00:00",
+    "gerado_em": "2026-12-27T03:01:06.350029+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -196,6 +196,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -388,6 +392,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       },
@@ -399,10 +407,6 @@
         "por_script": 1,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-27",
-            "downloads": 0
-          },
           {
             "data": "2026-11-28",
             "downloads": 0
@@ -517,6 +521,10 @@
           },
           {
             "data": "2026-12-26",
+            "downloads": 0
+          },
+          {
+            "data": "2026-12-27",
             "downloads": 0
           }
         ]
@@ -710,6 +718,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       },
@@ -721,10 +733,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-27",
-            "downloads": 0
-          },
           {
             "data": "2026-11-28",
             "downloads": 0
@@ -839,6 +847,10 @@
           },
           {
             "data": "2026-12-26",
+            "downloads": 0
+          },
+          {
+            "data": "2026-12-27",
             "downloads": 0
           }
         ]
@@ -1032,6 +1044,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       },
@@ -1043,10 +1059,6 @@
         "por_script": 0,
         "desde": "2026-10-18",
         "serie_diaria": [
-          {
-            "data": "2026-11-27",
-            "downloads": 0
-          },
           {
             "data": "2026-11-28",
             "downloads": 0
@@ -1162,6 +1174,10 @@
           {
             "data": "2026-12-26",
             "downloads": 1
+          },
+          {
+            "data": "2026-12-27",
+            "downloads": 0
           }
         ]
       }
@@ -1562,6 +1578,10 @@
           },
           {
             "data": "2026-12-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
             "visitantes": 0
           }
         ]
@@ -1978,6 +1998,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -2431,6 +2455,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -2619,6 +2647,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -2782,6 +2814,10 @@
           },
           {
             "data": "2026-12-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
             "visitantes": 0
           }
         ]
@@ -2980,6 +3016,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -3161,6 +3201,10 @@
           },
           {
             "data": "2026-12-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
             "visitantes": 0
           }
         ]
@@ -3344,6 +3388,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -3403,9 +3451,60 @@
         ],
         "deploy_pages": null
       },
+      "alertas": []
+    },
+    {
+      "slug": "radar_precos",
+      "nome": "Radar de Preços",
+      "repo": "ProductTracking",
+      "pages_url": "https://precos.gfvdata.com/",
+      "destaque": false,
+      "categoria": null,
+      "na_lista": true,
+      "github": true,
+      "ultimo_commit_dados": {
+        "data": "2026-11-15T21:54:26Z",
+        "mensagem": "Radar de Preços: decisões (produtos diferentes que disputam a mesma compra)",
+        "sha": "f23a126",
+        "url": "https://github.com/gfvdata-web/ProductTracking/commit/f23a126a95a396515e15d2e2a273ce78f5e7b278"
+      },
+      "site_no_ar": {
+        "ok": true,
+        "status_http": 200
+      },
+      "detalhes": {
+        "coleta": null,
+        "commits_dados": [
+          {
+            "data": "2026-11-15T21:54:26Z",
+            "mensagem": "Radar de Preços: decisões (produtos diferentes que disputam a mesma compra)",
+            "sha": "f23a126",
+            "url": "https://github.com/gfvdata-web/ProductTracking/commit/f23a126a95a396515e15d2e2a273ce78f5e7b278"
+          },
+          {
+            "data": "2026-11-14T18:52:27Z",
+            "mensagem": "Radar de Preços V2: cola o link e acompanha",
+            "sha": "2cc5619",
+            "url": "https://github.com/gfvdata-web/ProductTracking/commit/2cc5619fddb4956703d4568e7c8b77482f65668d"
+          },
+          {
+            "data": "2026-10-21T22:58:13Z",
+            "mensagem": "Radar de Preços: família QCY H3 (casamento, cor, comparativo)",
+            "sha": "dc2644f",
+            "url": "https://github.com/gfvdata-web/ProductTracking/commit/dc2644fdb217fc2d338935cb5afbf742a3f5fbfd"
+          },
+          {
+            "data": "2026-10-21T22:41:10Z",
+            "mensagem": "Radar de Preços: rastreador de poucos produtos exatos (1º: Canon SELPHY QX20)",
+            "sha": "4b7b86c",
+            "url": "https://github.com/gfvdata-web/ProductTracking/commit/4b7b86c3432fa2a795d60ae93397a90d2f52be27"
+          }
+        ],
+        "deploy_pages": null
+      },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 18,
+        "visitantes_unicos": 9,
         "serie_diaria": [
           {
             "data": "2026-11-27",
@@ -3473,23 +3572,23 @@
           },
           {
             "data": "2026-12-13",
-            "visitantes": 1
+            "visitantes": 0
           },
           {
             "data": "2026-12-14",
-            "visitantes": 1
+            "visitantes": 0
           },
           {
             "data": "2026-12-15",
-            "visitantes": 1
+            "visitantes": 0
           },
           {
             "data": "2026-12-16",
-            "visitantes": 2
+            "visitantes": 0
           },
           {
             "data": "2026-12-17",
-            "visitantes": 1
+            "visitantes": 0
           },
           {
             "data": "2026-12-18",
@@ -3497,7 +3596,7 @@
           },
           {
             "data": "2026-12-19",
-            "visitantes": 0
+            "visitantes": 1
           },
           {
             "data": "2026-12-20",
@@ -3505,7 +3604,7 @@
           },
           {
             "data": "2026-12-21",
-            "visitantes": 1
+            "visitantes": 0
           },
           {
             "data": "2026-12-22",
@@ -3526,60 +3625,13 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
-    },
-    {
-      "slug": "radar_precos",
-      "nome": "Radar de Preços",
-      "repo": "ProductTracking",
-      "pages_url": "https://precos.gfvdata.com/",
-      "destaque": false,
-      "categoria": null,
-      "na_lista": true,
-      "github": true,
-      "ultimo_commit_dados": {
-        "data": "2026-11-15T21:54:26Z",
-        "mensagem": "Radar de Preços: decisões (produtos diferentes que disputam a mesma compra)",
-        "sha": "f23a126",
-        "url": "https://github.com/gfvdata-web/ProductTracking/commit/f23a126a95a396515e15d2e2a273ce78f5e7b278"
-      },
-      "site_no_ar": {
-        "ok": true,
-        "status_http": 200
-      },
-      "detalhes": {
-        "coleta": null,
-        "commits_dados": [
-          {
-            "data": "2026-11-15T21:54:26Z",
-            "mensagem": "Radar de Preços: decisões (produtos diferentes que disputam a mesma compra)",
-            "sha": "f23a126",
-            "url": "https://github.com/gfvdata-web/ProductTracking/commit/f23a126a95a396515e15d2e2a273ce78f5e7b278"
-          },
-          {
-            "data": "2026-11-14T18:52:27Z",
-            "mensagem": "Radar de Preços V2: cola o link e acompanha",
-            "sha": "2cc5619",
-            "url": "https://github.com/gfvdata-web/ProductTracking/commit/2cc5619fddb4956703d4568e7c8b77482f65668d"
-          },
-          {
-            "data": "2026-10-21T22:58:13Z",
-            "mensagem": "Radar de Preços: família QCY H3 (casamento, cor, comparativo)",
-            "sha": "dc2644f",
-            "url": "https://github.com/gfvdata-web/ProductTracking/commit/dc2644fdb217fc2d338935cb5afbf742a3f5fbfd"
-          },
-          {
-            "data": "2026-10-21T22:41:10Z",
-            "mensagem": "Radar de Preços: rastreador de poucos produtos exatos (1º: Canon SELPHY QX20)",
-            "sha": "4b7b86c",
-            "url": "https://github.com/gfvdata-web/ProductTracking/commit/4b7b86c3432fa2a795d60ae93397a90d2f52be27"
-          }
-        ],
-        "deploy_pages": null
-      },
-      "alertas": []
     },
     {
       "slug": "melhor_preco",
@@ -3780,6 +3832,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -3943,6 +3999,10 @@
           },
           {
             "data": "2026-12-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
             "visitantes": 0
           }
         ]
@@ -4135,6 +4195,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -4156,7 +4220,7 @@
       },
       "periodo_publicado": {
         "inicio": "2026-12-13",
-        "fim": "2026-12-25"
+        "fim": "2026-12-26"
       },
       "site_no_ar": {
         "ok": true,
@@ -4296,6 +4360,10 @@
           },
           {
             "data": "2026-12-26",
+            "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
             "visitantes": 0
           }
         ]
@@ -4502,6 +4570,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 0
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
@@ -4666,6 +4738,10 @@
           {
             "data": "2026-12-26",
             "visitantes": 1
+          },
+          {
+            "data": "2026-12-27",
+            "visitantes": 0
           }
         ]
       }
