@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-28T09:01:05.969160+00:00",
+    "gerado_em": "2026-12-28T10:46:47.208700+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -75,7 +75,7 @@
       },
       "historico_arquivo": "dados/historico/bolao_f1.json",
       "acesso": {
-        "visitantes_unicos": 58,
+        "visitantes_unicos": 59,
         "serie_diaria": [
           {
             "data": "2026-11-28",
@@ -199,7 +199,7 @@
           },
           {
             "data": "2026-12-28",
-            "visitantes": 0
+            "visitantes": 1
           }
         ]
       }
@@ -2018,19 +2018,19 @@
       "form_url": "https://forms.gle/y3uXaukJXmP9GMED7",
       "form_rotulo": "Enviar fotos",
       "ultimo_commit_dados": {
-        "data": "2026-12-28T01:51:43Z",
-        "mensagem": "dados: leituras do esp32-01 até 2026-12-28T01:51",
-        "sha": "469d451",
-        "url": "https://github.com/gfvdata-web/PlantsCare/commit/469d4514f4b4e23602d27d9efa0218763aef856a"
+        "data": "2026-12-28T09:06:18Z",
+        "mensagem": "dados: leituras do esp32-01 até 2026-12-28T08:51",
+        "sha": "311cdbf",
+        "url": "https://github.com/gfvdata-web/PlantsCare/commit/311cdbff28779b3c80169a0dbeb9926c27b5f153"
       },
       "ultima_execucao_pipeline": {
-        "id": 52205172443,
+        "id": 52262589229,
         "evento": "schedule",
         "status": "completed",
         "conclusao": "success",
-        "criado_em": "2026-12-28T01:51:18Z",
-        "atualizado_em": "2026-12-28T01:52:16Z",
-        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/52205172443"
+        "criado_em": "2026-12-28T09:05:56Z",
+        "atualizado_em": "2026-12-28T09:06:50Z",
+        "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/52262589229"
       },
       "site_no_ar": {
         "ok": true,
@@ -2047,6 +2047,16 @@
             }
           ],
           "historico": [
+            {
+              "id": 52262589229,
+              "evento": "schedule",
+              "status": "completed",
+              "conclusao": "success",
+              "criado_em": "2026-12-28T09:05:56Z",
+              "atualizado_em": "2026-12-28T09:06:50Z",
+              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/52262589229",
+              "duracao_s": 54
+            },
             {
               "id": 52205172443,
               "evento": "schedule",
@@ -2186,26 +2196,16 @@
               "atualizado_em": "2026-12-24T21:49:41Z",
               "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/51672965063",
               "duracao_s": 46
-            },
-            {
-              "id": 51629453679,
-              "evento": "schedule",
-              "status": "completed",
-              "conclusao": "success",
-              "criado_em": "2026-12-24T16:56:39Z",
-              "atualizado_em": "2026-12-24T16:57:33Z",
-              "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/51629453679",
-              "duracao_s": 54
             }
           ],
           "ultimo_sucesso": {
-            "id": 52205172443,
+            "id": 52262589229,
             "evento": "schedule",
             "status": "completed",
             "conclusao": "success",
-            "criado_em": "2026-12-28T01:51:18Z",
-            "atualizado_em": "2026-12-28T01:52:16Z",
-            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/52205172443"
+            "criado_em": "2026-12-28T09:05:56Z",
+            "atualizado_em": "2026-12-28T09:06:50Z",
+            "url": "https://github.com/gfvdata-web/PlantsCare/actions/runs/52262589229"
           },
           "ultima_falha": null,
           "passos_ultima": [
@@ -2257,6 +2257,12 @@
         },
         "commits_dados": [
           {
+            "data": "2026-12-28T09:06:18Z",
+            "mensagem": "dados: leituras do esp32-01 até 2026-12-28T08:51",
+            "sha": "311cdbf",
+            "url": "https://github.com/gfvdata-web/PlantsCare/commit/311cdbff28779b3c80169a0dbeb9926c27b5f153"
+          },
+          {
             "data": "2026-12-28T01:51:43Z",
             "mensagem": "dados: leituras do esp32-01 até 2026-12-28T01:51",
             "sha": "469d451",
@@ -2279,12 +2285,6 @@
             "mensagem": "dados: leituras do esp32-01 até 2026-12-27T03:36",
             "sha": "038e170",
             "url": "https://github.com/gfvdata-web/PlantsCare/commit/038e170e64bcee1bc6e7d1e735c9ccb1fc5f255b"
-          },
-          {
-            "data": "2026-12-26T23:23:14Z",
-            "mensagem": "dados: leituras do esp32-01 até 2026-12-26T23:21",
-            "sha": "8a933a1",
-            "url": "https://github.com/gfvdata-web/PlantsCare/commit/8a933a1dcaf9e150674237d92f89a0d50ed98195"
           }
         ],
         "deploy_pages": null
