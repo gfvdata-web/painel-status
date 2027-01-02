@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2027-01-02T04:39:17.619227+00:00",
+    "gerado_em": "2027-01-02T06:01:01.205745+00:00",
     "descricao": "Status de atualização de dados e acesso dos sites gfvdata-web"
   },
   "sites": [
@@ -1877,7 +1877,7 @@
       "alertas": [],
       "historico_arquivo": "dados/historico/chess_tracking.json",
       "acesso": {
-        "visitantes_unicos": 35,
+        "visitantes_unicos": 39,
         "serie_diaria": [
           {
             "data": "2026-12-03",
@@ -2001,7 +2001,7 @@
           },
           {
             "data": "2027-01-02",
-            "visitantes": 0
+            "visitantes": 4
           }
         ]
       }
@@ -3453,7 +3453,7 @@
       },
       "alertas": [],
       "acesso": {
-        "visitantes_unicos": 18,
+        "visitantes_unicos": 22,
         "serie_diaria": [
           {
             "data": "2026-12-03",
@@ -3577,7 +3577,7 @@
           },
           {
             "data": "2027-01-02",
-            "visitantes": 0
+            "visitantes": 4
           }
         ]
       }
@@ -4588,136 +4588,7 @@
         ],
         "deploy_pages": null
       },
-      "alertas": [],
-      "acesso": {
-        "visitantes_unicos": 36,
-        "serie_diaria": [
-          {
-            "data": "2026-12-03",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-04",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-05",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-06",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-07",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-08",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-09",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-10",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-11",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-12",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-13",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-14",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-15",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-16",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-17",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-18",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-19",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-20",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-21",
-            "visitantes": 1
-          },
-          {
-            "data": "2026-12-22",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-23",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-24",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-25",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-26",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-27",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-28",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-29",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-30",
-            "visitantes": 0
-          },
-          {
-            "data": "2026-12-31",
-            "visitantes": 0
-          },
-          {
-            "data": "2027-01-01",
-            "visitantes": 0
-          },
-          {
-            "data": "2027-01-02",
-            "visitantes": 0
-          }
-        ]
-      }
+      "alertas": []
     },
     {
       "slug": "site_raiz",
